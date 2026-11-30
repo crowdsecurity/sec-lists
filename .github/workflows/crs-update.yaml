@@ -85,6 +85,9 @@ jobs:
                       setvar:tx.crs_setup_version=$CRS_SETUP_VERSION"
                   EOF
 
+                  # Point the data file references to crs/<version>/, where the hub installs them
+                  .github/scripts/prefix-crs-data-paths.sh "$TARGET_DIR"
+
                   # Clean up tarball
                   rm -f coreruleset-*.tar.gz
 
