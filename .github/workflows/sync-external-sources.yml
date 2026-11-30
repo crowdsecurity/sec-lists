@@ -9,6 +9,10 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: sync-external-sources
+  cancel-in-progress: false
+
 jobs:
   sync-external-sources:
     runs-on: ubuntu-latest
@@ -101,24 +105,23 @@ jobs:
             echo "::warning::Errors occurred for:$ERRORS"
           fi
 
-      - name: Create PR with changes
+      - name: Open PR (or reuse an up-to-date one) and close superseded ones
         if: env.NEEDS_UPDATE == 'true'
+        env:
+          BRANCH_PREFIX: sync-external-sources-
+          PR_TITLE: "Sync external sources:${{ env.CHANGED_NAMES }}"
+          PR_BODY: "Automated update of external sources. Changed files: ${{ env.CHANGED_FILES }}"
         run: |
           set -euo pipefail
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          BRANCH_NAME="sync-external-sources-$(date +%s)"
-          git checkout -b "$BRANCH_NAME"
+          git checkout -b "${BRANCH_PREFIX}$(date +%s)"
 
           for f in ${{ env.CHANGED_FILES }}; do
             git add "$f"
           done
-          git commit -m "Sync external sources:${{ env.CHANGED_NAMES }}"
+          git commit -m "$PR_TITLE"
 
-          git push --set-upstream origin "$BRANCH_NAME"
-
-          PR_URL=$(gh pr create \
-            --title "Sync external sources:${{ env.CHANGED_NAMES }}" \
-            --body "Automated update of external sources. Changed files: ${{ env.CHANGED_FILES }}")
+          .github/scripts/open-or-supersede-pr.sh

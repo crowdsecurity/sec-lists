@@ -9,6 +9,10 @@ permissions:
     contents: write
     pull-requests: write
 
+concurrency:
+    group: sync-crs
+    cancel-in-progress: false
+
 jobs:
     sync-crs:
         runs-on: ubuntu-latest
@@ -41,13 +45,6 @@ jobs:
 
                   # Strip 'v' prefix for directory naming
                   VERSION_NUMBER="${UPSTREAM_VERSION#v}"
-
-                  # Check for existing open PR to avoid duplicates
-                  EXISTING_PR=$(gh pr list --search "Update CRS to ${UPSTREAM_VERSION}" --state open --json number -q '.[0].number' || echo "")
-                  if [ -n "$EXISTING_PR" ]; then
-                    echo "PR #$EXISTING_PR already exists for $UPSTREAM_VERSION, skipping"
-                    exit 0
-                  fi
 
                   echo "UPSTREAM_VERSION=$UPSTREAM_VERSION" >> $GITHUB_ENV
                   echo "VERSION_NUMBER=$VERSION_NUMBER" >> $GITHUB_ENV
@@ -92,9 +89,9 @@ jobs:
                   git config user.name "github-actions[bot]"
                   git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-                  # Create branch
-                  BRANCH_NAME="update-crs-$UPSTREAM_VERSION"
-                  git checkout -b "$BRANCH_NAME"
+                  # Create branch (unique per run: an older PR for the same
+                  # version may still hold the plain name)
+                  git checkout -b "update-crs-$UPSTREAM_VERSION-$(date +%s)"
 
                   # Update version tracking file
                   echo -n "$UPSTREAM_VERSION" > .github/crs-version.txt
@@ -102,15 +99,16 @@ jobs:
                   # Stage and commit
                   git add "$TARGET_DIR/" .github/crs-version.txt
                   git commit -m "Add CRS $UPSTREAM_VERSION rules"
-                  git push --set-upstream origin "$BRANCH_NAME" --force-with-lease
 
-                  # Create PR
-                  gh pr create \
-                    --title "Update CRS to $UPSTREAM_VERSION" \
-                    --body "This PR adds CRS version $VERSION_NUMBER rules from upstream release $UPSTREAM_VERSION.
+                  # Open the PR unless an open one already carries this exact
+                  # change; close older CRS update PRs it supersedes.
+                  export BRANCH_PREFIX="update-crs-"
+                  export PR_TITLE="Update CRS to $UPSTREAM_VERSION"
+                  export PR_BODY="This PR adds CRS version $VERSION_NUMBER rules from upstream release $UPSTREAM_VERSION.
 
                   **Changes:**
                   - Added \`appsec/crs/$VERSION_NUMBER/\` with all rule files (.conf) and data files (.data) from upstream
                   - Updated version tracker to $UPSTREAM_VERSION
 
                   **Source:** https://github.com/$CRS_REPO/releases/tag/$UPSTREAM_VERSION"
+                  .github/scripts/open-or-supersede-pr.sh

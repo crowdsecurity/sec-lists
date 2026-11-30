@@ -9,6 +9,10 @@ permissions:
     contents: write
     pull-requests: write
 
+concurrency:
+    group: sync-crs-plugins
+    cancel-in-progress: false
+
 jobs:
     sync:
         runs-on: ubuntu-latest
@@ -73,6 +77,12 @@ jobs:
 
                   git add .github/crs-plugins/$REPO_NAME.txt appsec/crs-plugins/$REPO_NAME/*.conf
                   git commit -m "Update $REPO_NAME plugin to version ${{ env.UPSTREAM_LATEST_VERSION }}"
-                  git push --set-upstream origin $BRANCH_NAME --force-with-lease
 
-                  gh pr create --title "Update $REPO_NAME plugin to version ${{ env.UPSTREAM_LATEST_VERSION }}" --body "This PR updates the $REPO_NAME plugin to version ${{ env.UPSTREAM_LATEST_VERSION }}." --label "plugin update"
+                  # Open the PR unless an open one for this plugin already carries
+                  # this exact change; close older PRs for this plugin it supersedes.
+                  # The trailing '-' keeps one plugin's prefix from matching another's.
+                  export BRANCH_PREFIX="update-${{ matrix.item }}-"
+                  export PR_TITLE="Update $REPO_NAME plugin to version ${{ env.UPSTREAM_LATEST_VERSION }}"
+                  export PR_BODY="This PR updates the $REPO_NAME plugin to version ${{ env.UPSTREAM_LATEST_VERSION }}."
+                  export PR_LABEL="plugin update"
+                  .github/scripts/open-or-supersede-pr.sh
