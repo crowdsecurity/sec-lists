@@ -99,6 +99,7 @@ deepseek-harness
 Digincore
 DIIbot
 DirBuster
+Dirbuster
 Discobot
 Discoverybot
 DittoSpyder
@@ -129,6 +130,7 @@ FemtosearchBot
 feroxbuster
 FHscan
 fimap
+Fimap
 Firefox/7.0
 FlashGet
 Foobot
@@ -377,6 +379,7 @@ Spbot
 Spinn3r
 SputnikBot
 sqlmap
+Sqlmap
 Sqlworm
 Sqworm
 SuperBot
@@ -453,6 +456,7 @@ WebZIP
 WeSEE
 Wfuzz
 WhatWeb
+Whatweb
 Who.is\ Bot
 WinHTTrack
 WiseGuys\ Robot

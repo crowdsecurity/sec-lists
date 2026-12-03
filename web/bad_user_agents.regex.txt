@@ -99,6 +99,7 @@
 \bDigincore\b
 \bDIIbot\b
 \bDirBuster\b
+\bDirbuster\b
 \bDiscobot\b
 \bDiscoverybot\b
 \bDittoSpyder\b
@@ -129,6 +130,7 @@
 \bferoxbuster\b
 \bFHscan\b
 \bfimap\b
+\bFimap\b
 \bFirefox/7.0\b
 \bFlashGet\b
 \bFoobot\b
@@ -377,6 +379,7 @@
 \bSpinn3r\b
 \bSputnikBot\b
 \bsqlmap\b
+\bSqlmap\b
 \bSqlworm\b
 \bSqworm\b
 \bSuperBot\b
@@ -453,6 +456,7 @@
 \bWeSEE\b
 \bWfuzz\b
 \bWhatWeb\b
+\bWhatweb\b
 \bWho.is\ Bot\b
 \bWinHTTrack\b
 \bWiseGuys\ Robot\b
