@@ -95,7 +95,6 @@ DataCha0s
 DBLBot
 decepticon
 Decepticon
-deepseek-harness
 Digincore
 DIIbot
 DirBuster
