@@ -1,25 +1,47 @@
 name: Sync R2
+
+# Mirrors the repository to the hub-data R2 buckets:
+#   prod: crowdsec-hub-data-prod, served at https://hub-data.crowdsec.net/
+#   dev:  crowdsec-hub-data-dev,  served at https://hub-data-dev.crowdsec.net/
+# A push syncs both. A manual run (on any branch) only syncs dev, to try a
+# change there before merging it.
 on:
   push:
     branches:
       - master
       - r2/sync
+  workflow_dispatch:
+
+permissions: {}
+
 jobs:
   sync-r2:
+    name: Sync R2 (${{ matrix.env }})
     runs-on: ubuntu-latest
     permissions:
       contents: read
+    strategy:
+      # A failing dev sync must not cancel the prod one.
+      fail-fast: false
+      matrix:
+        env: ${{ fromJSON(github.event_name == 'push' && '["prod", "dev"]' || '["dev"]') }}
+    concurrency:
+      group: r2-sync-${{ matrix.env }}
+      cancel-in-progress: false
     env:
-      AWS_ACCESS_KEY_ID: ${{ secrets.CLOUDFLARE_R2_ACCESS_KEY_ID }}
-      AWS_SECRET_ACCESS_KEY: ${{ secrets.CLOUDFLARE_R2_SECRET_ACCESS_KEY }}
+      AWS_ACCESS_KEY_ID: ${{ matrix.env == 'prod' && secrets.CLOUDFLARE_R2_ACCESS_KEY_ID || secrets.CLOUDFLARE_R2_DEV_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ matrix.env == 'prod' && secrets.CLOUDFLARE_R2_SECRET_ACCESS_KEY || secrets.CLOUDFLARE_R2_DEV_SECRET_ACCESS_KEY }}
       AWS_REGION: auto
       AWS_EC2_METADATA_DISABLED: true
       AWS_S3_FORCE_PATH_STYLE: true
       R2_ENDPOINT: ${{ secrets.CLOUDFLARE_R2_ACCOUNT_ID }}
+      R2_BUCKET: crowdsec-hub-data-${{ matrix.env }}
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Sync content to R2
         run: |
-          aws s3 sync --content-type text/plain --metadata-directive REPLACE . s3://crowdsec-hub-data-prod --exclude ".git/*" --exclude ".github/*" --endpoint-url "$R2_ENDPOINT"
+          aws s3 sync --content-type text/plain --metadata-directive REPLACE . "s3://${R2_BUCKET}" --exclude ".git/*" --exclude ".github/*" --endpoint-url "$R2_ENDPOINT"
