@@ -95,7 +95,6 @@
 \bDBLBot\b
 \bdecepticon\b
 \bDecepticon\b
-\bdeepseek-harness\b
 \bDigincore\b
 \bDIIbot\b
 \bDirBuster\b
