@@ -44,7 +44,7 @@ env.json
 .jupyter/jupyter_notebook_config.json
 .git/HEAD
 .git/config
-.git
+/.git
 .gitlab-ci/.env
 .history
 .hta
