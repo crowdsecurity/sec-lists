@@ -132,5 +132,26 @@
     "user_agent": "iframely/",
     "comment": "Iframely Preview Agent (link previews / rich embeds on behalf of Atlassian Jira, Canva, Notion, ...) - https://iframely.com/ips-v4 + https://iframely.com/ips-v6 (auto-synced); the \"iframely/\" token deliberately does not match the same operator's Iframely-Processing/ and Iframely-Training/ agents",
     "urls": ["https://iframely.com/ips-v4", "https://iframely.com/ips-v6"]
+  },
+  {
+    "name": "amazonbot",
+    "user_agent": "amazonbot",
+    "comment": "Amazonbot - https://amzndevresources.com/amazonbot/amazonbot-ip-addresses.json (auto-synced). Amazon no longer documents rDNS verification, only the published IP lists - see https://developer.amazon.com/amazonbot",
+    "urls": ["https://amzndevresources.com/amazonbot/amazonbot-ip-addresses.json"],
+    "jq_filter": "[.prefixes[] | .ipv4Prefix // .ipv6Prefix] | .[]"
+  },
+  {
+    "name": "amazon-searchbot",
+    "user_agent": "amzn-searchbot",
+    "comment": "Amzn-SearchBot (Alexa / Amazon search experiences, not used for AI training) - https://amzndevresources.com/amazonbot/searchbot-ip-addresses.json (auto-synced)",
+    "urls": ["https://amzndevresources.com/amazonbot/searchbot-ip-addresses.json"],
+    "jq_filter": "[.prefixes[] | .ipv4Prefix // .ipv6Prefix] | .[]"
+  },
+  {
+    "name": "amazon-user",
+    "user_agent": "amzn-user",
+    "comment": "Amzn-User (user-triggered fetches, e.g. Alexa queries; may not follow all robots.txt directives) - https://amzndevresources.com/amazonbot/amznuser-ip-addresses.json (auto-synced)",
+    "urls": ["https://amzndevresources.com/amazonbot/amznuser-ip-addresses.json"],
+    "jq_filter": "[.prefixes[] | .ipv4Prefix // .ipv6Prefix] | .[]"
   }
 ]
