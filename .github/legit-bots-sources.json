@@ -77,6 +77,13 @@
     "jq_filter": "[.prefixes[] | .ipv4Prefix // .ipv6Prefix] | .[]"
   },
   {
+    "name": "commoncrawl",
+    "user_agent": "ccbot",
+    "comment": "CCBot (Common Crawl) - forward-confirmed rDNS crawl.commoncrawl.org, plus published ranges from https://index.commoncrawl.org/ccbot.json (auto-synced) for IPv6 addresses that have no PTR record",
+    "urls": ["https://index.commoncrawl.org/ccbot.json"],
+    "jq_filter": "[.prefixes[] | .ipv4Prefix // .ipv6Prefix] | .[]"
+  },
+  {
     "name": "ahrefs",
     "user_agent": "ahrefsbot|ahrefssiteaudit",
     "comment": "AhrefsBot / AhrefsSiteAudit - https://api.ahrefs.com/v3/public/crawler-ip-ranges (auto-synced). rDNS ahrefs.net does not forward-confirm, so this is IP based.",

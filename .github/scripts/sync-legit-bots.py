@@ -7,9 +7,10 @@ user_agent regex and file comment to keep, and one or more URLs to pull ranges
 from. JSON sources are reduced with `jq_filter`; sources without one are read as
 plain text, one address or CIDR per line.
 
-Entries verified by reverse DNS (googlebot, seznam, linkedin, ...) have nothing
-to poll and are deliberately absent from the config - this script never touches
-them.
+Entries verified only by reverse DNS (googlebot, seznam, linkedin, ...) have
+nothing to poll and are deliberately absent from the config - this script never
+touches them. An entry that is in the config keeps its other fields (rdns, asns,
+...) when its ranges are rewritten.
 
 Writes GitHub Actions outputs (changed, names, files) when GITHUB_OUTPUT is set.
 Exits non-zero only if every source failed, so one broken vendor endpoint cannot
@@ -79,21 +80,30 @@ def parse_ranges(text):
     return [str(n) for n in uniq]
 
 
-def render(entry, ranges):
+def current_entry(path):
+    try:
+        with open(path) as fh:
+            line = [l for l in fh.read().splitlines() if not l.startswith("#")][0]
+        return json.loads(line)
+    except (OSError, IndexError, ValueError):
+        return {}
+
+
+def render(entry, ranges, existing):
+    # keep any other identity fields already in the file (rdns, asns, ...): an
+    # entry can be verified by rDNS for IPv4 and by published ranges for IPv6
+    extra = {k: v for k, v in existing.items()
+             if k not in ("name", "user_agent", "ranges")}
     body = json.dumps(
-        {"name": entry["name"], "user_agent": entry["user_agent"], "ranges": ranges},
+        {"name": entry["name"], "user_agent": entry["user_agent"], **extra,
+         "ranges": ranges},
         separators=(",", ":"), ensure_ascii=False,
     )
     return f"# {entry['comment']}\n{body}\n"
 
 
 def current_range_count(path):
-    try:
-        with open(path) as fh:
-            line = [l for l in fh.read().splitlines() if not l.startswith("#")][0]
-        return len(json.loads(line).get("ranges", []))
-    except (OSError, IndexError, ValueError):
-        return 0
+    return len(current_entry(path).get("ranges", []))
 
 
 def main():
@@ -135,7 +145,7 @@ def main():
                 f"Confirm the vendor really retired these before merging."
             )
 
-        new = render(entry, ranges)
+        new = render(entry, ranges, current_entry(path))
         old = open(path).read() if os.path.exists(path) else None
         if old == new:
             print(f"   {name}: unchanged ({len(ranges)} ranges)")
