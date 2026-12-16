@@ -3,37 +3,40 @@
  *
  * Reports what each API's source looks like, read through a clean realm so a
  * patched toString cannot hide itself; the appsec-config decides what counts
- * as patched. One character per SCAN entry, so the cookie cost is fixed:
+ * as patched. Output is one <id><code> pair per SCAN entry, e.g. "00=01=02P".
+ * Codes:
  *   =  native-shaped source
  *   P  native-shaped source, but carries .prototype (native methods and
  *      getters never do)
  *   ~  any other source
  *   -  absent, or not a function
  *   !  reading it threw
+ * Codes are never hex, so two hex characters in a row are always one whole id
+ * and a rule can match one API with e.g. `matches "0f[~P]"`.
  */
 
-// Position in the output is the index here: append only. Reordering or
-// removing an entry changes what existing rules read, and needs a v2 file.
+// Ids are two lowercase hex characters. Rules match on them: never change or
+// reuse an id. Entries can be added, removed or reordered freely.
 const SCAN = [
-  "Function.prototype.toString",
-  "navigator.permissions.query",
-  "navigator.webdriver",
-  "navigator.userAgentData.getHighEntropyValues",
-  "navigator.deviceMemory",
-  "navigator.hardwareConcurrency",
-  "navigator.plugins",
-  "navigator.mediaDevices.enumerateDevices",
-  "speechSynthesis.getVoices",
-  "HTMLCanvasElement.prototype.toDataURL",
-  "WebGLRenderingContext.prototype.getParameter",
-  "WebGLRenderingContext.prototype.getExtension",
-  "Intl.DateTimeFormat.prototype.resolvedOptions",
-  "navigator.userAgent",
-  "navigator.appCodeName",
-  "navigator.platform",
-  "navigator.languages",
-  "devicePixelRatio",
-  "matchMedia",
+  ["00", "Function.prototype.toString"],
+  ["01", "navigator.permissions.query"],
+  ["02", "navigator.webdriver"],
+  ["03", "navigator.userAgentData.getHighEntropyValues"],
+  ["04", "navigator.deviceMemory"],
+  ["05", "navigator.hardwareConcurrency"],
+  ["06", "navigator.plugins"],
+  ["07", "navigator.mediaDevices.enumerateDevices"],
+  ["08", "speechSynthesis.getVoices"],
+  ["09", "HTMLCanvasElement.prototype.toDataURL"],
+  ["0a", "WebGLRenderingContext.prototype.getParameter"],
+  ["0b", "WebGLRenderingContext.prototype.getExtension"],
+  ["0c", "Intl.DateTimeFormat.prototype.resolvedOptions"],
+  ["0d", "navigator.userAgent"],
+  ["0e", "navigator.appCodeName"],
+  ["0f", "navigator.platform"],
+  ["10", "navigator.languages"],
+  ["11", "devicePixelRatio"],
+  ["12", "matchMedia"],
 ];
 
 // Shape only, not the name: Gecko prints a getter as "function platform()"
@@ -86,11 +89,11 @@ export function collectSignals(fp) {
     document.body.appendChild(frame);
     const toStr = frame.contentWindow.Function.prototype.toString;
     let out = "";
-    for (const path of SCAN) {
+    for (const [id, path] of SCAN) {
       try {
-        out += observe(path, toStr);
+        out += id + observe(path, toStr);
       } catch {
-        out += "!";
+        out += id + "!";
       }
     }
     fp.custom.cfApiObs = out;
