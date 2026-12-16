@@ -1,40 +1,67 @@
 #!/usr/bin/env python3
-"""Generate .data-index.json: the versioned list of the data files served by hub-data.crowdsec.net.
+"""Generate .data-index.json: the data files served by hub-data.crowdsec.net and every version ever published.
 
 Every file in a subdirectory of the repository is a data file, keyed by its path (the hub-data URL path).
-Versions follow the hub's .index.json convention: the previous index is read back, a file keeps its version
-while its sha256 matches one already listed, and a new content gets the next version (+0.1). Removed files
-are dropped from the index. HAPI (hapi_data_sync) uploads the result for every synced branch.
+A version is identified by its sha256: the previous index is read back, a known digest keeps its first publication
+date, a new one is added with the date of the commit being indexed, and latest is the digest in the repository.
+
+Like hub-data (R2, updated incrementally, never deleted from), the index only grows: a file removed from the
+repository keeps its entry and its latest version, which hub-data still serves. HAPI (hapi_data_sync) uploads
+the result for every synced branch.
 """
 
 import argparse
-import decimal
 import hashlib
 import json
 import subprocess
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 INDEX_FILE = ".data-index.json"
+FORMAT = 1
+SOURCE = "sec-lists"
+PUBLISHER = "crowdsecurity"
+
+
+def git(root: Path, *args: str) -> str:
+    return subprocess.run(["git", *args], cwd=root, check=True, capture_output=True, text=True).stdout
 
 
 def data_files(root: Path) -> list[str]:
     """Tracked files in a subdirectory that isn't hidden (.github, ...): top-level files aren't data."""
-    out = subprocess.run(["git", "ls-files", "-z"], cwd=root, check=True, capture_output=True).stdout
-    paths = [p for p in out.decode().split("\0") if p]
+    paths = [p for p in git(root, "ls-files", "-z").split("\0") if p]
     return sorted(p for p in paths if "/" in p and not any(part.startswith(".") for part in p.split("/")))
 
 
-def file_entry(path: Path, previous: dict) -> dict:
+def commit_date(root: Path) -> str:
+    """Date of the indexed commit, in UTC: the same commit always gives the same index."""
+    date = datetime.fromisoformat(git(root, "log", "-1", "--format=%cI").strip())
+    return date.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def previous_files(index_path: Path) -> dict:
+    if not index_path.exists():
+        return {}
+    previous = json.loads(index_path.read_text())
+    if previous.get("format") != FORMAT:
+        # an index in an older format (numbered versions) has no publication dates: start over
+        return {}
+    return previous.get("files", {})
+
+
+def file_entry(path: Path, previous: dict, published_at: str) -> dict:
     content = path.read_bytes()
     digest = hashlib.sha256(content).hexdigest()
     versions = dict(previous.get("versions", {}))
-    current = next((number for number, detail in versions.items() if detail["digest"] == digest), None)
-    if current is None:
-        last = max((decimal.Decimal(number) for number in versions), default=decimal.Decimal("0.0"))
-        current = str(last + decimal.Decimal("0.1"))
-        versions[current] = {"digest": digest, "size": len(content)}
-    return {"version": current, "versions": versions}
+    versions.setdefault(digest, {"size": len(content), "published_at": published_at})
+    return {
+        "visibility": "public",
+        "publisher": PUBLISHER,
+        "source": SOURCE,
+        "latest": digest,
+        "versions": versions,
+    }
 
 
 def main() -> int:
@@ -43,15 +70,15 @@ def main() -> int:
     args = parser.parse_args()
 
     index_path = args.root / INDEX_FILE
-    previous = json.loads(index_path.read_text()).get("data-files", {}) if index_path.exists() else {}
+    # files removed from the repository keep their entry: the index never shrinks
+    files = previous_files(index_path)
+    published_at = commit_date(args.root)
+    for path in data_files(args.root):
+        files[path] = file_entry(args.root / path, files.get(path, {}), published_at)
 
-    index = {
-        "data-files": {
-            path: file_entry(args.root / path, previous.get(path, {})) for path in data_files(args.root)
-        }
-    }
+    index = {"format": FORMAT, "files": dict(sorted(files.items()))}
     index_path.write_text(json.dumps(index, indent=2, sort_keys=True) + "\n")
-    print(f"{INDEX_FILE}: {len(index['data-files'])} files", file=sys.stderr)
+    print(f"{INDEX_FILE}: {len(files)} files", file=sys.stderr)
     return 0
 
 

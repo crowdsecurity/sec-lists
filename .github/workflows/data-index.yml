@@ -1,8 +1,9 @@
 name: Update data index
 
-# Regenerates .data-index.json (versions and digests of every data file) on the branches that HAPI syncs,
+# Regenerates .data-index.json (every version, by sha256, of every data file) on the branches that HAPI syncs,
 # and commits it to the branch: the push reaches HAPI through the repository webhook (hapi_data_sync).
-# The index is not a data file: sync.yml and r2-sync.yml don't publish it.
+# The index is not a data file: sync.yml and r2-sync.yml don't publish it. Like R2, it only grows: a removed
+# file keeps its entry, a new content adds a version.
 on:
   push:
     branches:
