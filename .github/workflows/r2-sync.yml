@@ -5,11 +5,16 @@ name: Sync R2
 #   dev:  crowdsec-hub-data-dev,  served at https://hub-data-dev.crowdsec.net/
 # A push syncs both. A manual run (on any branch) only syncs dev, to try a
 # change there before merging it.
+# master (and r2/sync, or a manual run) goes to the root of the bucket. The other
+# branches that HAPI syncs (v*, test*) go under a "<branch>/" prefix, so that each
+# branch serves the files its data index (/<branch>/.data-index.json) describes.
 on:
   push:
     branches:
       - master
       - r2/sync
+      - "v[0-9]+.[0-9]+.[0-9]+*"
+      - "test*"
   workflow_dispatch:
 
 permissions: {}
@@ -36,6 +41,8 @@ jobs:
       AWS_S3_FORCE_PATH_STYLE: true
       R2_ENDPOINT: ${{ secrets.CLOUDFLARE_R2_ACCOUNT_ID }}
       R2_BUCKET: crowdsec-hub-data-${{ matrix.env }}
+      # Empty for master, r2/sync and manual runs. (Written this way round: '' is falsy in an expression.)
+      R2_PREFIX: ${{ (github.event_name == 'push' && github.ref_name != 'master' && github.ref_name != 'r2/sync') && format('{0}/', github.ref_name) || '' }}
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -44,4 +51,4 @@ jobs:
 
       - name: Sync content to R2
         run: |
-          aws s3 sync --content-type text/plain --metadata-directive REPLACE . "s3://${R2_BUCKET}" --exclude ".git/*" --exclude ".github/*" --exclude ".data-index.json" --endpoint-url "$R2_ENDPOINT"
+          aws s3 sync --content-type text/plain --metadata-directive REPLACE . "s3://${R2_BUCKET}/${R2_PREFIX}" --exclude ".git/*" --exclude ".github/*" --exclude ".data-index.json" --endpoint-url "$R2_ENDPOINT"
