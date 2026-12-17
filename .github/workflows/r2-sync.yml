@@ -5,11 +5,19 @@ name: Sync R2
 #   dev:  crowdsec-hub-data-dev,  served at https://hub-data-dev.crowdsec.net/
 # A push syncs both. A manual run (on any branch) only syncs dev, to try a
 # change there before merging it.
+# master (and r2/sync, or a manual run) goes to the root of the bucket. The other
+# branches that HAPI syncs (v*, test*) go under a "<branch>/" prefix, so that each
+# branch serves the files its data index (/<branch>/.data-index.json) describes.
+# A new branch first gets a copy of the root (master's files, the mmdb databases
+# included, which aren't in this repository) and keeps it: the automatic updates
+# only change master, HAPI freezes the same versions in the branch's data index.
 on:
   push:
     branches:
       - master
       - r2/sync
+      - "v[0-9]+.[0-9]+.[0-9]+*"
+      - "test*"
   workflow_dispatch:
 
 permissions: {}
@@ -36,12 +44,25 @@ jobs:
       AWS_S3_FORCE_PATH_STYLE: true
       R2_ENDPOINT: ${{ secrets.CLOUDFLARE_R2_ACCOUNT_ID }}
       R2_BUCKET: crowdsec-hub-data-${{ matrix.env }}
+      # Empty for master, r2/sync and manual runs. (Written this way round: '' is falsy in an expression.)
+      R2_PREFIX: ${{ (github.event_name == 'push' && github.ref_name != 'master' && github.ref_name != 'r2/sync') && format('{0}/', github.ref_name) || '' }}
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
         with:
           persist-credentials: false
 
-      - name: Sync content to R2
+      # Skips the root's other branch prefixes (v*, test*, not test/). Done before
+      # the checkout is uploaded, which overrides the files the branch changed.
+      - name: Copy master to the new branch
+        if: github.event.created && env.R2_PREFIX != ''
         run: |
-          aws s3 sync --content-type text/plain --metadata-directive REPLACE . "s3://${R2_BUCKET}" --exclude ".git/*" --exclude ".github/*" --endpoint-url "$R2_ENDPOINT"
+          aws s3 sync "s3://${R2_BUCKET}/" "s3://${R2_BUCKET}/${R2_PREFIX}" --exclude "v[0-9]*" --exclude "test[!/]*" --endpoint-url "$R2_ENDPOINT"
+
+      - name: Sync content to R2
+        env:
+          CREATED: ${{ github.event.created }}
+        run: |
+          # after the copy, the objects are newer than the checkout: sync would skip a changed file of the same size
+          if [ "$CREATED" = true ]; then op="cp --recursive"; else op=sync; fi
+          aws s3 $op --content-type text/plain --metadata-directive REPLACE . "s3://${R2_BUCKET}/${R2_PREFIX}" --exclude ".git/*" --exclude ".github/*" --exclude ".data-index.json" --endpoint-url "$R2_ENDPOINT"

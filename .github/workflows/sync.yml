@@ -22,4 +22,4 @@ jobs:
 
       - name: Sync content
         run: |
-          aws s3 sync --content-type text/plain --metadata-directive REPLACE . s3://crowdsec-hub --exclude ".git/*" --exclude ".github/*"
+          aws s3 sync --content-type text/plain --metadata-directive REPLACE . s3://crowdsec-hub --exclude ".git/*" --exclude ".github/*" --exclude ".data-index.json"
