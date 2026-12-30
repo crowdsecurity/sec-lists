@@ -1,0 +1,4109 @@
+{
+  "files": {
+    "appsec/crowdsec_disposable_email_domains.data": {
+      "latest": "a1c80cce660dcd596c0bec549dab92488068f160363bc368a034c750a0857c32",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a1c80cce660dcd596c0bec549dab92488068f160363bc368a034c750a0857c32": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 337
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/cpanel-rule-exclusions-plugin/cpanel-rule-exclusions-before.conf": {
+      "latest": "8433fce90b44fd6adfdda9b68f2cb9d1c8f81c4c26af586eeaf1d0648d510726",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8433fce90b44fd6adfdda9b68f2cb9d1c8f81c4c26af586eeaf1d0648d510726": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1704
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/cpanel-rule-exclusions-plugin/cpanel-rule-exclusions-config.conf": {
+      "latest": "f4c93c6b8c404237b4ac7a01332476827982216f3e39dbb1f9735045e0cc6ce4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f4c93c6b8c404237b4ac7a01332476827982216f3e39dbb1f9735045e0cc6ce4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1555
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/dokuwiki-rule-exclusions-plugin/dokuwiki-rule-exclusions-before.conf": {
+      "latest": "ba93cc37f8c6a101b13fa8681eff740fd0c4235a9dcf6a0a1fb63be98dc5aa74",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ba93cc37f8c6a101b13fa8681eff740fd0c4235a9dcf6a0a1fb63be98dc5aa74": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7828
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/dokuwiki-rule-exclusions-plugin/dokuwiki-rule-exclusions-config.conf": {
+      "latest": "921dc270f6709e8c27db23b2d845bb8702bf8862584497f4c6a6ee99dab5c762",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "921dc270f6709e8c27db23b2d845bb8702bf8862584497f4c6a6ee99dab5c762": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1574
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/drupal-rule-exclusions-plugin/drupal-rule-exclusions-before.conf": {
+      "latest": "1c529d96f4df82bf57edc64ce7541b25923b608d020ebf42fd635d0717d5dcac",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "1c529d96f4df82bf57edc64ce7541b25923b608d020ebf42fd635d0717d5dcac": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 14133
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/drupal-rule-exclusions-plugin/drupal-rule-exclusions-config.conf": {
+      "latest": "01ee7ff94b101c42dbb7117a73af6d3bc3327fc24a92cd774be3623f45d8df9f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "01ee7ff94b101c42dbb7117a73af6d3bc3327fc24a92cd774be3623f45d8df9f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1562
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/google-oauth2-plugin/google-oauth2-before.conf": {
+      "latest": "fae61c05985d8869897e05f052846cdec7f1e4ece06b186551f5b288324d6344",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "fae61c05985d8869897e05f052846cdec7f1e4ece06b186551f5b288324d6344": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2462
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/google-oauth2-plugin/google-oauth2-config.conf": {
+      "latest": "11945a6abcb42b6f66b37cbe594fe37a86db2dd5f657709c674c39e796524b46",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "11945a6abcb42b6f66b37cbe594fe37a86db2dd5f657709c674c39e796524b46": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1508
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/nextcloud-rule-exclusions-plugin/nextcloud-rule-exclusions-before.conf": {
+      "latest": "5961ff529dcd59fdd0faa3c34720e3ec735d0f8a74437e9d0fdc9361d8671049",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "5961ff529dcd59fdd0faa3c34720e3ec735d0f8a74437e9d0fdc9361d8671049": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 108970
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/nextcloud-rule-exclusions-plugin/nextcloud-rule-exclusions-config.conf": {
+      "latest": "b29bff5dc90f9d7769c14806fcebb8de571dbe372bdf4b371c43bb564320f2f8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b29bff5dc90f9d7769c14806fcebb8de571dbe372bdf4b371c43bb564320f2f8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3363
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/phpbb-rule-exclusions-plugin/phpbb-rule-exclusions-before.conf": {
+      "latest": "60ab969d01444d1e3dd634057d8a823a34bf53ec46290d383d740784e34c887a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "60ab969d01444d1e3dd634057d8a823a34bf53ec46290d383d740784e34c887a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8895
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/phpbb-rule-exclusions-plugin/phpbb-rule-exclusions-config.conf": {
+      "latest": "22923096d7705354d29619f62f7dbc93a8e7ea59d2fe98f1b986665fb588c3f4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "22923096d7705354d29619f62f7dbc93a8e7ea59d2fe98f1b986665fb588c3f4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1556
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/phpmyadmin-rule-exclusions-plugin/phpmyadmin-rule-exclusions-after.conf": {
+      "latest": "278bc3558d66289510aff703a7fc9d42e1c032baf09eebe767c89aeec373454c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "278bc3558d66289510aff703a7fc9d42e1c032baf09eebe767c89aeec373454c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1043
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/phpmyadmin-rule-exclusions-plugin/phpmyadmin-rule-exclusions-before.conf": {
+      "latest": "955b2804d353990b1a855c07335a14cc20cf837a5f1176c7196ee12dbad644e2",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "955b2804d353990b1a855c07335a14cc20cf837a5f1176c7196ee12dbad644e2": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 42481
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/phpmyadmin-rule-exclusions-plugin/phpmyadmin-rule-exclusions-config.conf": {
+      "latest": "3e96eacb813a6fd9b70c8854c59c5a57b05044a8edbac172fb3fe0880c40c001",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "3e96eacb813a6fd9b70c8854c59c5a57b05044a8edbac172fb3fe0880c40c001": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1770
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/wordpress-rule-exclusions-plugin/wordpress-rule-exclusions-before.conf": {
+      "latest": "d6bb0e6a2848e6d39e73818537b21058c61a2b80a7b9e0de79fe2b3238eb9076",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d6bb0e6a2848e6d39e73818537b21058c61a2b80a7b9e0de79fe2b3238eb9076": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 55180
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/wordpress-rule-exclusions-plugin/wordpress-rule-exclusions-config.conf": {
+      "latest": "cdffad1a5410057a06cc2ce0489c470f77c69af876d79536f5f34e88c00bced2",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "cdffad1a5410057a06cc2ce0489c470f77c69af876d79536f5f34e88c00bced2": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1543
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/xenforo-rule-exclusions-plugin/xenforo-rule-exclusions-before.conf": {
+      "latest": "f65f5600d9cb2004291013461fd206dd7cf2743398e8e40e5285f0588c0d6df3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f65f5600d9cb2004291013461fd206dd7cf2743398e8e40e5285f0588c0d6df3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 21405
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs-plugins/xenforo-rule-exclusions-plugin/xenforo-rule-exclusions-config.conf": {
+      "latest": "dcd4091a4b611931715f9b6a4c10a02210d617a810f044ef8e7d16fc9a6b6253",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "dcd4091a4b611931715f9b6a4c10a02210d617a810f044ef8e7d16fc9a6b6253": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1561
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-901-INITIALIZATION.conf": {
+      "latest": "4a27b595f5c6760fbbbaaa83fbac5453c440ebbca4a4a80e655aa625b93f40b8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4a27b595f5c6760fbbbaaa83fbac5453c440ebbca4a4a80e655aa625b93f40b8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 13066
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-905-COMMON-EXCEPTIONS.conf": {
+      "latest": "1847b6cd6cd1e37e5c2650fdda76aeab177d56239a8c30cfb921b8c28ec24820",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "1847b6cd6cd1e37e5c2650fdda76aeab177d56239a8c30cfb921b8c28ec24820": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1599
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-911-METHOD-ENFORCEMENT.conf": {
+      "latest": "74c13eedd4c169114e60677e4bebfdca1c466a91a1a3567eec767a7ae443ee4f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "74c13eedd4c169114e60677e4bebfdca1c466a91a1a3567eec767a7ae443ee4f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2668
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-913-SCANNER-DETECTION.conf": {
+      "latest": "b62006b54671177759da507bea46ead913787fc5f4a0bcff13ef3f79d017fbd7",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b62006b54671177759da507bea46ead913787fc5f4a0bcff13ef3f79d017fbd7": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6637
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-920-PROTOCOL-ENFORCEMENT.conf": {
+      "latest": "7b72577dc38a445411faf23ba1c8ab1462fb49bf953b8345711a2867eeb6994b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7b72577dc38a445411faf23ba1c8ab1462fb49bf953b8345711a2867eeb6994b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 57076
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-921-PROTOCOL-ATTACK.conf": {
+      "latest": "8aaef9c4f96bf3640aea503eb9343668b7c5dd94759dcfb4b11fd8ec62b7a3a4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8aaef9c4f96bf3640aea503eb9343668b7c5dd94759dcfb4b11fd8ec62b7a3a4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 20104
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-922-MULTIPART-ATTACK.conf": {
+      "latest": "d1d8352e29915de0b93adca91646830cf33039e56bc1835c745e4989a640cd51",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d1d8352e29915de0b93adca91646830cf33039e56bc1835c745e4989a640cd51": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4468
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-930-APPLICATION-ATTACK-LFI.conf": {
+      "latest": "f2e5f72271293a6c08761db3caa22777fc3e6f48d05e98492e434d57823e9749",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f2e5f72271293a6c08761db3caa22777fc3e6f48d05e98492e434d57823e9749": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7711
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-931-APPLICATION-ATTACK-RFI.conf": {
+      "latest": "9a8655e7cef8b1de86190cd91eb65f9c42cd6e0f8f7b425f89bf47baa0a36537",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9a8655e7cef8b1de86190cd91eb65f9c42cd6e0f8f7b425f89bf47baa0a36537": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8462
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-932-APPLICATION-ATTACK-RCE.conf": {
+      "latest": "7fa2150b827ea6c420b79cb018ff7f12fdbec52197447aecad5d09a547c1f7e4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7fa2150b827ea6c420b79cb018ff7f12fdbec52197447aecad5d09a547c1f7e4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 113503
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-933-APPLICATION-ATTACK-PHP.conf": {
+      "latest": "a65086197f22228b68d0b7ed4ef1a3cb11160f474d029d6b990c7eb9638c639e",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a65086197f22228b68d0b7ed4ef1a3cb11160f474d029d6b990c7eb9638c639e": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 34348
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-934-APPLICATION-ATTACK-GENERIC.conf": {
+      "latest": "846b0488da97961bbf009519e951e3d2fd6d31c50a8314cd9ab53c1e6551c8f6",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "846b0488da97961bbf009519e951e3d2fd6d31c50a8314cd9ab53c1e6551c8f6": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 19674
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-941-APPLICATION-ATTACK-XSS.conf": {
+      "latest": "0ad1befbb8c2d96b71534f0cf6e8c72f17f307d0017825ee9b0af509b34656c0",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "0ad1befbb8c2d96b71534f0cf6e8c72f17f307d0017825ee9b0af509b34656c0": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 48186
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-942-APPLICATION-ATTACK-SQLI.conf": {
+      "latest": "8c999e1033b10e73d4b473bd6d4f179fe2c197fd100db772bbff5f8683e216c9",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8c999e1033b10e73d4b473bd6d4f179fe2c197fd100db772bbff5f8683e216c9": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 91914
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-943-APPLICATION-ATTACK-SESSION-FIXATION.conf": {
+      "latest": "984a46a3c1b90e8b18da1700f4271e999542ff7f3abba725fc7518f7cd9f4712",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "984a46a3c1b90e8b18da1700f4271e999542ff7f3abba725fc7518f7cd9f4712": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5086
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-944-APPLICATION-ATTACK-JAVA.conf": {
+      "latest": "b4a5181a2df04db790fa7dbcddfe4ba1d89519ac1241bc33cfe0a6689bdee348",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b4a5181a2df04db790fa7dbcddfe4ba1d89519ac1241bc33cfe0a6689bdee348": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 21818
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/REQUEST-949-BLOCKING-EVALUATION.conf": {
+      "latest": "6cb9d3ee4daf17b5357cf608400003fd38e9da648711169a9c41b3c33c435ed8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6cb9d3ee4daf17b5357cf608400003fd38e9da648711169a9c41b3c33c435ed8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6575
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/RESPONSE-950-DATA-LEAKAGES.conf": {
+      "latest": "3eb0b420f828fd6d4d6572baf91e8ad022a49c7ee9887594fd5b8cd63bc8873c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "3eb0b420f828fd6d4d6572baf91e8ad022a49c7ee9887594fd5b8cd63bc8873c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4373
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/RESPONSE-951-DATA-LEAKAGES-SQL.conf": {
+      "latest": "02938f7e6a34e71ba23c082f27d8093347970edac5b8d66b5ca969cb3d236132",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "02938f7e6a34e71ba23c082f27d8093347970edac5b8d66b5ca969cb3d236132": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 14857
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/RESPONSE-952-DATA-LEAKAGES-JAVA.conf": {
+      "latest": "30f26305509d53b4b0b0c4adbf2650ab84c54da41fe0cb3c6745cafc8fcdc40b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "30f26305509d53b4b0b0c4adbf2650ab84c54da41fe0cb3c6745cafc8fcdc40b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3341
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/RESPONSE-953-DATA-LEAKAGES-PHP.conf": {
+      "latest": "61f89547a3b95246db5ae03a299eac0d9ad6fae52595e81e7389ae6ba8b2ae8a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "61f89547a3b95246db5ae03a299eac0d9ad6fae52595e81e7389ae6ba8b2ae8a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5065
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/RESPONSE-954-DATA-LEAKAGES-IIS.conf": {
+      "latest": "3454dede8b5e24c60e255a433b8118556b1475339041d8ab7929301111ad16ef",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "3454dede8b5e24c60e255a433b8118556b1475339041d8ab7929301111ad16ef": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4779
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/RESPONSE-955-WEB-SHELLS.conf": {
+      "latest": "548495aaf83b2dda794c023c4387d7cf9d8734d4a962323b4ffd3041e822ade6",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "548495aaf83b2dda794c023c4387d7cf9d8734d4a962323b4ffd3041e822ade6": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 16696
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/RESPONSE-959-BLOCKING-EVALUATION.conf": {
+      "latest": "d6058f8a9a3f9623b83380c098e253a0ecc3144a339e182efa24b583ccfa3902",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d6058f8a9a3f9623b83380c098e253a0ecc3144a339e182efa24b583ccfa3902": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7249
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/RESPONSE-980-CORRELATION.conf": {
+      "latest": "7a3f827bcc561bd8c13bd7ff19dd1e1382844286d5ca13f7eda22461da8a3bc5",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7a3f827bcc561bd8c13bd7ff19dd1e1382844286d5ca13f7eda22461da8a3bc5": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6742
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/crawlers-user-agents.data": {
+      "latest": "198114cc75838f5cce81a937fd6eb1b44305e0da3e731e31e545e24db04bb9c8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "198114cc75838f5cce81a937fd6eb1b44305e0da3e731e31e545e24db04bb9c8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2134
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/crs-setup.conf": {
+      "latest": "7a80c9d46a00cd25b1071dfef7617f7aefc9ca2ce95603a0287a64b2ee072f48",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7a80c9d46a00cd25b1071dfef7617f7aefc9ca2ce95603a0287a64b2ee072f48": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 196
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/iis-errors.data": {
+      "latest": "b14193bd4f3306da296dfde284d3d536f3bd7de38c5635ad2379289ee18b48b2",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b14193bd4f3306da296dfde284d3d536f3bd7de38c5635ad2379289ee18b48b2": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4215
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/java-classes.data": {
+      "latest": "58364828a32bf7caafae184996b10e52fdcef7f570b41f8c16b0683db2d42167",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "58364828a32bf7caafae184996b10e52fdcef7f570b41f8c16b0683db2d42167": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1699
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/java-code-leakages.data": {
+      "latest": "cef3ac262bd5aff61eff1ed783ced149041bd44667cfd68a224d765b91a4660a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "cef3ac262bd5aff61eff1ed783ced149041bd44667cfd68a224d765b91a4660a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 264
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/java-errors.data": {
+      "latest": "ddc0c0f6f7f9ed4be844b725f73bda72c6a12712a0a7e1e15f5343f429611160",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ddc0c0f6f7f9ed4be844b725f73bda72c6a12712a0a7e1e15f5343f429611160": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 240
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/lfi-os-files.data": {
+      "latest": "6dceddeb870a0e70166b29e59551a51264a400bea7b33fa4ac921e100d6e16ae",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6dceddeb870a0e70166b29e59551a51264a400bea7b33fa4ac921e100d6e16ae": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 11677
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/php-config-directives.data": {
+      "latest": "c4de571a22b121ca33acb6e9b10f4dab5c6954c5306f7f93eb6334a86e54eff6",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "c4de571a22b121ca33acb6e9b10f4dab5c6954c5306f7f93eb6334a86e54eff6": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 12765
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/php-errors-pl2.data": {
+      "latest": "4f9f36e3efba569b7d5de11e7f76152027c32c2ce89262b5ba0594960690d3a0",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4f9f36e3efba569b7d5de11e7f76152027c32c2ce89262b5ba0594960690d3a0": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 126
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/php-errors.data": {
+      "latest": "013a86a507e4ef6903cc585f4cb0c062436ac8c9099eeb85a9ce84418de48bca",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "013a86a507e4ef6903cc585f4cb0c062436ac8c9099eeb85a9ce84418de48bca": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 75836
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/php-function-names-933150.data": {
+      "latest": "2d5b5c300839de027daca356b7755039c1c3f6b0b85a7edad94bf22217b6f544",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "2d5b5c300839de027daca356b7755039c1c3f6b0b85a7edad94bf22217b6f544": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 683
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/php-function-names-933151.data": {
+      "latest": "f8083cafa74b8746f8238411801655cae792de0b2895bffb340bac521b3875eb",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f8083cafa74b8746f8238411801655cae792de0b2895bffb340bac521b3875eb": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 21942
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/php-variables.data": {
+      "latest": "07ffd3c28d5d79e18e3844352fc3dd122af7e0037dbfebe6ed4dad403e9a95de",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "07ffd3c28d5d79e18e3844352fc3dd122af7e0037dbfebe6ed4dad403e9a95de": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 610
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/restricted-files.data": {
+      "latest": "1c3123b2cbbe09e48da4d901e4f4ac6ed76c7d7a896017f74333847db0be965c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "1c3123b2cbbe09e48da4d901e4f4ac6ed76c7d7a896017f74333847db0be965c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3871
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/restricted-upload.data": {
+      "latest": "9d6565e2b95f2f382a102bdf5c24056354b507ea9923954480a2c14f84dec93e",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9d6565e2b95f2f382a102bdf5c24056354b507ea9923954480a2c14f84dec93e": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 390
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/scanners-headers.data": {
+      "latest": "c32b2bdd5db260ddd4a94e9ad6cbb0afe2f7fe3f83ae1d3e7265b3f3794ab970",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "c32b2bdd5db260ddd4a94e9ad6cbb0afe2f7fe3f83ae1d3e7265b3f3794ab970": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 216
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/scanners-urls.data": {
+      "latest": "28c12103022af25a6a27139c81ed772adee41db13e776976d7527e650ba01b4c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "28c12103022af25a6a27139c81ed772adee41db13e776976d7527e650ba01b4c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 418
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/scanners-user-agents.data": {
+      "latest": "e89148b6511e4b3ed75acdd97c55027de19306e293dd6c3c15710cb0098fe9f4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e89148b6511e4b3ed75acdd97c55027de19306e293dd6c3c15710cb0098fe9f4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5422
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/scripting-user-agents.data": {
+      "latest": "d7051e95013de1c626a5871426b9bb8c01309a48cf7fda67c97662b58f02fbe8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d7051e95013de1c626a5871426b9bb8c01309a48cf7fda67c97662b58f02fbe8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1446
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/sql-errors.data": {
+      "latest": "9aefb4ccc771b16ba3fda1fa0e1ee2be8858b4145412904d1fdfac42bf4d6c3f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9aefb4ccc771b16ba3fda1fa0e1ee2be8858b4145412904d1fdfac42bf4d6c3f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4267
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/ssrf.data": {
+      "latest": "bacb633d5ed724fd3552a11af66a6fe8e73e16309dd2ea59f059161e4a31dce3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "bacb633d5ed724fd3552a11af66a6fe8e73e16309dd2ea59f059161e4a31dce3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4542
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/unix-shell.data": {
+      "latest": "8cd30bf37db66725ea5401cdf08c1f9a8e7e0eec48706b1117b1de90187e94af",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8cd30bf37db66725ea5401cdf08c1f9a8e7e0eec48706b1117b1de90187e94af": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7475
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/web-shells-php.data": {
+      "latest": "a6066bb0e0f37abd4c32e0fc75b116e120860fb9531839e70960880b5c93381f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a6066bb0e0f37abd4c32e0fc75b116e120860fb9531839e70960880b5c93381f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8264
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.0.0-rc1/windows-powershell-commands.data": {
+      "latest": "5055ffeb4ce22869dee0f611045991e64365e980bba68649f4468aea86476d93",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "5055ffeb4ce22869dee0f611045991e64365e980bba68649f4468aea86476d93": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7222
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-901-INITIALIZATION.conf": {
+      "latest": "7d35b35a050cebd95fb407c4f8d795f6a76e6e57ea60a432cad7cad3b044e5bc",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7d35b35a050cebd95fb407c4f8d795f6a76e6e57ea60a432cad7cad3b044e5bc": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 15109
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-905-COMMON-EXCEPTIONS.conf": {
+      "latest": "2e9a7f06588d034ba8fc211c100827dda0bef3230b69861687a276aa067ac1d7",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "2e9a7f06588d034ba8fc211c100827dda0bef3230b69861687a276aa067ac1d7": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1640
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-911-METHOD-ENFORCEMENT.conf": {
+      "latest": "162ddfa877018ded556f4b6f5331d2450ecc86107bfa60212cab4b95a319327f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "162ddfa877018ded556f4b6f5331d2450ecc86107bfa60212cab4b95a319327f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2993
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-913-SCANNER-DETECTION.conf": {
+      "latest": "5a5c437f808e9aedd0e0ebfd18199e2ab5387fc190ca021ae913cb0f6907eae6",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "5a5c437f808e9aedd0e0ebfd18199e2ab5387fc190ca021ae913cb0f6907eae6": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3643
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-920-PROTOCOL-ENFORCEMENT.conf": {
+      "latest": "44863653f0022d8fef30a000f6fd3859bf8bf91a537f48bd8933543857032ceb",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "44863653f0022d8fef30a000f6fd3859bf8bf91a537f48bd8933543857032ceb": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 64003
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-921-PROTOCOL-ATTACK.conf": {
+      "latest": "30f2f5309824c574638d8090b41090e1681322768a7676c17b662caa836cc714",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "30f2f5309824c574638d8090b41090e1681322768a7676c17b662caa836cc714": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 22682
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-922-MULTIPART-ATTACK.conf": {
+      "latest": "c68c83d501f7c248cb56caec8a071b488d33020ed1004088aa4b9bf6ab2eeb0d",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "c68c83d501f7c248cb56caec8a071b488d33020ed1004088aa4b9bf6ab2eeb0d": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5870
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-930-APPLICATION-ATTACK-LFI.conf": {
+      "latest": "f3f12c48000e6dc2fc6bef9c4724fc1cba15182d9ae79da4ac38fe474a7e90ab",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f3f12c48000e6dc2fc6bef9c4724fc1cba15182d9ae79da4ac38fe474a7e90ab": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8288
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-931-APPLICATION-ATTACK-RFI.conf": {
+      "latest": "7757cbe630935995bcf2eb2fa8051a90a03ac52436380085b22df46f624b973c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7757cbe630935995bcf2eb2fa8051a90a03ac52436380085b22df46f624b973c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 9055
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-932-APPLICATION-ATTACK-RCE.conf": {
+      "latest": "e3a246e5055b1eb7bf3394b352b5eb211f88e1be73bf8c735624f59dc78d8f7f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e3a246e5055b1eb7bf3394b352b5eb211f88e1be73bf8c735624f59dc78d8f7f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 179055
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-933-APPLICATION-ATTACK-PHP.conf": {
+      "latest": "40e3ef144cf2de65558d78c4bc4c796582181710f280a58d70ed980913a0f5ca",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "40e3ef144cf2de65558d78c4bc4c796582181710f280a58d70ed980913a0f5ca": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 34426
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-934-APPLICATION-ATTACK-GENERIC.conf": {
+      "latest": "e85ec094444db55a20ac3ec86a9e239e749246519b61ee89c8a7253993386288",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e85ec094444db55a20ac3ec86a9e239e749246519b61ee89c8a7253993386288": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 19999
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-941-APPLICATION-ATTACK-XSS.conf": {
+      "latest": "6d3f51c791e1257e15c491155f9c31c752cf56f8f5aa88e7d1e0591397804c18",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6d3f51c791e1257e15c491155f9c31c752cf56f8f5aa88e7d1e0591397804c18": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 52431
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-942-APPLICATION-ATTACK-SQLI.conf": {
+      "latest": "261c4c5061a62aeb8de70b2e19aa99924c00e82a57e0efad725493bf3534b5fb",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "261c4c5061a62aeb8de70b2e19aa99924c00e82a57e0efad725493bf3534b5fb": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 98354
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-943-APPLICATION-ATTACK-SESSION-FIXATION.conf": {
+      "latest": "b2a93788ce6c9847c5181a391a060cc80dc522f3736c38356e54dee490528024",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b2a93788ce6c9847c5181a391a060cc80dc522f3736c38356e54dee490528024": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5862
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-944-APPLICATION-ATTACK-JAVA.conf": {
+      "latest": "733062d59c46a31834de167cf35f4e4cda5ed3d32f64d14fe39342df7525bd91",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "733062d59c46a31834de167cf35f4e4cda5ed3d32f64d14fe39342df7525bd91": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 22837
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/REQUEST-949-BLOCKING-EVALUATION.conf": {
+      "latest": "ccec26a8dabf764ef6ef279066ab9abe90a84a3565f6f728e9a30bc395d02f86",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ccec26a8dabf764ef6ef279066ab9abe90a84a3565f6f728e9a30bc395d02f86": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8089
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/RESPONSE-950-DATA-LEAKAGES.conf": {
+      "latest": "6ec1ecaa70e1f145913ac87f55c3e0236f5f3f719abc69949c6861d45dccc8a1",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6ec1ecaa70e1f145913ac87f55c3e0236f5f3f719abc69949c6861d45dccc8a1": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5685
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/RESPONSE-951-DATA-LEAKAGES-SQL.conf": {
+      "latest": "1e54dad7af2485e087ea7453e941d6f5d0bc80480f01b964dfc5ce1e7ef9607f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "1e54dad7af2485e087ea7453e941d6f5d0bc80480f01b964dfc5ce1e7ef9607f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 17046
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/RESPONSE-952-DATA-LEAKAGES-JAVA.conf": {
+      "latest": "1ae6b80843b0b00d02d8582f0a16b537e5ef65cc8575082557b547fe7a0586e5",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "1ae6b80843b0b00d02d8582f0a16b537e5ef65cc8575082557b547fe7a0586e5": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3390
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/RESPONSE-953-DATA-LEAKAGES-PHP.conf": {
+      "latest": "3799c07614e088f3f4f79698044fdcf46c938253be1af5f9651e8b77a853ee8a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "3799c07614e088f3f4f79698044fdcf46c938253be1af5f9651e8b77a853ee8a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5929
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/RESPONSE-954-DATA-LEAKAGES-IIS.conf": {
+      "latest": "86ac87d0e702009984a439b3aa45bb88cb8059a0a363d6a3d42a94ee6eaa1c21",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "86ac87d0e702009984a439b3aa45bb88cb8059a0a363d6a3d42a94ee6eaa1c21": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5653
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/RESPONSE-955-WEB-SHELLS.conf": {
+      "latest": "275484b167790284d4512c974b66d64f25e83a7d0bac5f7654678298f5ad0223",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "275484b167790284d4512c974b66d64f25e83a7d0bac5f7654678298f5ad0223": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 19618
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/RESPONSE-959-BLOCKING-EVALUATION.conf": {
+      "latest": "a1b6b4ab83e51adcf594813006555fd15de9da270c73bde46ff6394ab4e0d294",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a1b6b4ab83e51adcf594813006555fd15de9da270c73bde46ff6394ab4e0d294": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8763
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/RESPONSE-980-CORRELATION.conf": {
+      "latest": "c42dab15648e54dad2b74a0ea1eb447faa9a373960ed8b86a77033a7aa10a540",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "c42dab15648e54dad2b74a0ea1eb447faa9a373960ed8b86a77033a7aa10a540": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7568
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/crs-setup.conf": {
+      "latest": "50e3341afb4dc3e4e46ea8e003d6a88994f3bb70726c6b1b7e980b0a96bfb3da",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "50e3341afb4dc3e4e46ea8e003d6a88994f3bb70726c6b1b7e980b0a96bfb3da": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 284
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/iis-errors.data": {
+      "latest": "b14193bd4f3306da296dfde284d3d536f3bd7de38c5635ad2379289ee18b48b2",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b14193bd4f3306da296dfde284d3d536f3bd7de38c5635ad2379289ee18b48b2": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4215
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/java-classes.data": {
+      "latest": "ce783ea2e42458cbfcadc081c449a6e109626b51cd459f0a4f35b02d690cf92e",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ce783ea2e42458cbfcadc081c449a6e109626b51cd459f0a4f35b02d690cf92e": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1825
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/java-errors.data": {
+      "latest": "ddc0c0f6f7f9ed4be844b725f73bda72c6a12712a0a7e1e15f5343f429611160",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ddc0c0f6f7f9ed4be844b725f73bda72c6a12712a0a7e1e15f5343f429611160": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 240
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/lfi-os-files.data": {
+      "latest": "5cee71d022c069a2ae814f599e28e790355329f691d171934753725bd7473e4b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "5cee71d022c069a2ae814f599e28e790355329f691d171934753725bd7473e4b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 12296
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/php-config-directives.data": {
+      "latest": "9b5be859008a518f5a08b0cff82f4e1b93268dc8462d1250f93a29437a43eae3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9b5be859008a518f5a08b0cff82f4e1b93268dc8462d1250f93a29437a43eae3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 12725
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/php-errors-pl2.data": {
+      "latest": "defb3e272a8375639d99a774a9287a94c1456502237eaa2e6df8329e302561d5",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "defb3e272a8375639d99a774a9287a94c1456502237eaa2e6df8329e302561d5": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 155
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/php-errors.data": {
+      "latest": "25c07f3cdffcf0b03a907386e602e00108a67e823fd79d86eee87a57d245b9cf",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "25c07f3cdffcf0b03a907386e602e00108a67e823fd79d86eee87a57d245b9cf": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 75989
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/php-function-names-933150.data": {
+      "latest": "c90dd0a33f4132fcdc3f8e99de0d41724e19d9dd49f548f7cc3a105a8cbaf414",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "c90dd0a33f4132fcdc3f8e99de0d41724e19d9dd49f548f7cc3a105a8cbaf414": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3408
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/php-function-names-933151.data": {
+      "latest": "2c70102d395aba50f1b2adf7af5bcc305e151bca49206a91e9f3dd9c123dbfcc",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "2c70102d395aba50f1b2adf7af5bcc305e151bca49206a91e9f3dd9c123dbfcc": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 38099
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/php-variables.data": {
+      "latest": "07ffd3c28d5d79e18e3844352fc3dd122af7e0037dbfebe6ed4dad403e9a95de",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "07ffd3c28d5d79e18e3844352fc3dd122af7e0037dbfebe6ed4dad403e9a95de": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 610
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/restricted-files.data": {
+      "latest": "4846e823ddd393fd6ff987e2b88ce0d1bceb22149d4710cbbe5b86e17c081dc1",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4846e823ddd393fd6ff987e2b88ce0d1bceb22149d4710cbbe5b86e17c081dc1": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5207
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/restricted-upload.data": {
+      "latest": "54dae2c6cd72c7e08e37186a594a8c25d00cffd29043ee6669434c51e2a0d89f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "54dae2c6cd72c7e08e37186a594a8c25d00cffd29043ee6669434c51e2a0d89f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2843
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/scanners-user-agents.data": {
+      "latest": "d92d09898d00f77c62c72b09973d99199de29cd0c4a9b2607f5ac1cd2745950e",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d92d09898d00f77c62c72b09973d99199de29cd0c4a9b2607f5ac1cd2745950e": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1950
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/sql-errors.data": {
+      "latest": "68af3089af7b33d0fd59ced7d33952b17541d2a78037cfe86b2964097f4bb3e0",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "68af3089af7b33d0fd59ced7d33952b17541d2a78037cfe86b2964097f4bb3e0": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4373
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/ssrf.data": {
+      "latest": "eaad498a8ed2b74080af81835fe0106f9998bbe55dea144451a847b3cd1515cd",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "eaad498a8ed2b74080af81835fe0106f9998bbe55dea144451a847b3cd1515cd": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5413
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/unix-shell.data": {
+      "latest": "7d13359472971951807b8432b11aa108770b6a8e8acbd3199e347a2a5ffc68d3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7d13359472971951807b8432b11aa108770b6a8e8acbd3199e347a2a5ffc68d3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8289
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/web-shells-asp.data": {
+      "latest": "4ebbd5ab8fe4d10f18dd69b56e9e935eb861c1bf327893532221578feaa5c0cc",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4ebbd5ab8fe4d10f18dd69b56e9e935eb861c1bf327893532221578feaa5c0cc": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1067
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/web-shells-php.data": {
+      "latest": "9e67cf50981651658292031edd32fb0a8c2c761de8778a02f8539d6dd61d1341",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9e67cf50981651658292031edd32fb0a8c2c761de8778a02f8539d6dd61d1341": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8438
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.14.0/windows-powershell-commands.data": {
+      "latest": "5055ffeb4ce22869dee0f611045991e64365e980bba68649f4468aea86476d93",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "5055ffeb4ce22869dee0f611045991e64365e980bba68649f4468aea86476d93": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7222
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-901-INITIALIZATION.conf": {
+      "latest": "0a7dfccf87cc2f8ea2afbb3c8ed3e59d69f5cc27d8a934b6b958cb564d28805c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "0a7dfccf87cc2f8ea2afbb3c8ed3e59d69f5cc27d8a934b6b958cb564d28805c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 18607
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-905-COMMON-EXCEPTIONS.conf": {
+      "latest": "8c3e62f2e79d0bb3413e51a61b26d3eccc87cba23d95963b2b1514e5155c27e7",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8c3e62f2e79d0bb3413e51a61b26d3eccc87cba23d95963b2b1514e5155c27e7": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1640
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-911-METHOD-ENFORCEMENT.conf": {
+      "latest": "1d9a08d955e205e64ebf6313cf4a8f4711956cd19762aac680bf3169612e93a0",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "1d9a08d955e205e64ebf6313cf4a8f4711956cd19762aac680bf3169612e93a0": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2972
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-913-SCANNER-DETECTION.conf": {
+      "latest": "896b5e9f6a42c1a2327aca9e961c169aa6eda3b5a9b1704ec7ddb9c7c3a838cb",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "896b5e9f6a42c1a2327aca9e961c169aa6eda3b5a9b1704ec7ddb9c7c3a838cb": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3620
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-920-PROTOCOL-ENFORCEMENT.conf": {
+      "latest": "4550747b301abbfa7a072644c0db04041e971760e678943c29b7a4daa31a403b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4550747b301abbfa7a072644c0db04041e971760e678943c29b7a4daa31a403b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 69018
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-921-PROTOCOL-ATTACK.conf": {
+      "latest": "d07f08d8af15477ef04f7ff9ebdbffeee081afe78d5c9f174a23a1f38adcae67",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d07f08d8af15477ef04f7ff9ebdbffeee081afe78d5c9f174a23a1f38adcae67": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 24003
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-922-MULTIPART-ATTACK.conf": {
+      "latest": "11497df11f882b14ab16d84a5b9ee6e8df80201bb427ebf9934c53781bacbc8b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "11497df11f882b14ab16d84a5b9ee6e8df80201bb427ebf9934c53781bacbc8b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7616
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-930-APPLICATION-ATTACK-LFI.conf": {
+      "latest": "41508150ed3e63fd2bef19c6d2c89f7d4ca0e3e5c11b8274b0c1c25d94eedcff",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "41508150ed3e63fd2bef19c6d2c89f7d4ca0e3e5c11b8274b0c1c25d94eedcff": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 9538
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-931-APPLICATION-ATTACK-RFI.conf": {
+      "latest": "f0702896585fff0a3d82984d4fcc014136565421170d6a22b766c33324622eb2",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f0702896585fff0a3d82984d4fcc014136565421170d6a22b766c33324622eb2": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 9696
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-932-APPLICATION-ATTACK-RCE.conf": {
+      "latest": "bdf04d7b55ba7ccd8db485556cb091f7602375bb3f05444fab97bbb727168a15",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "bdf04d7b55ba7ccd8db485556cb091f7602375bb3f05444fab97bbb727168a15": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 212374
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-933-APPLICATION-ATTACK-PHP.conf": {
+      "latest": "75dc9301b5a56ad91fd3c01d6f050724e277c9b09779d04ebdd3c52ca205e3b9",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "75dc9301b5a56ad91fd3c01d6f050724e277c9b09779d04ebdd3c52ca205e3b9": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 71049
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-934-APPLICATION-ATTACK-GENERIC.conf": {
+      "latest": "ba7f5df15a766fdb7250777888a3e2346a02637d7f461d6b6046688561e38a92",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ba7f5df15a766fdb7250777888a3e2346a02637d7f461d6b6046688561e38a92": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 27192
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-941-APPLICATION-ATTACK-XSS.conf": {
+      "latest": "2a33fa32daca6b1d2bf354fbe54dcb5355d84fe3362c8b13ca412cf422caaf50",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "2a33fa32daca6b1d2bf354fbe54dcb5355d84fe3362c8b13ca412cf422caaf50": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 55720
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-942-APPLICATION-ATTACK-SQLI.conf": {
+      "latest": "8dadc742af2bb6b7e5b48570cb0201930cd9cfe9e3de94776e736605ea7be228",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8dadc742af2bb6b7e5b48570cb0201930cd9cfe9e3de94776e736605ea7be228": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 98961
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-943-APPLICATION-ATTACK-SESSION-FIXATION.conf": {
+      "latest": "ede2218f226d3b32e1dc4056f72ed771a857a6bad71dbcf3dd457e83d57d6fa5",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ede2218f226d3b32e1dc4056f72ed771a857a6bad71dbcf3dd457e83d57d6fa5": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6811
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-944-APPLICATION-ATTACK-JAVA.conf": {
+      "latest": "8748bfcd817da3c00cbf1822624b9d0358d5fceaf851f350b206f8eadbcba34c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8748bfcd817da3c00cbf1822624b9d0358d5fceaf851f350b206f8eadbcba34c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 23661
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-949-BLOCKING-EVALUATION.conf": {
+      "latest": "3ee1a0ca0e88d851a6015cb5f125df78a5a4055540a4427452f53733e2f34f60",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "3ee1a0ca0e88d851a6015cb5f125df78a5a4055540a4427452f53733e2f34f60": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8089
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/REQUEST-999-COMMON-EXCEPTIONS-AFTER.conf": {
+      "latest": "da61f6f1d5be9b66c2436efc5cd5368ff618954d26cae37204128be21001f99c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "da61f6f1d5be9b66c2436efc5cd5368ff618954d26cae37204128be21001f99c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4813
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/RESPONSE-950-DATA-LEAKAGES.conf": {
+      "latest": "8febe6f1f9f20e1290f85134676f45ddf0dccbf91b695140a7f17d3b89c6de4c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8febe6f1f9f20e1290f85134676f45ddf0dccbf91b695140a7f17d3b89c6de4c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6630
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/RESPONSE-951-DATA-LEAKAGES-SQL.conf": {
+      "latest": "181191b04830bfa8c0cfea62f97f61be6c55c02c8b1015cfbe07ac99d2673282",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "181191b04830bfa8c0cfea62f97f61be6c55c02c8b1015cfbe07ac99d2673282": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 19070
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/RESPONSE-952-DATA-LEAKAGES-JAVA.conf": {
+      "latest": "e86183764723e48dd083dec54044676621451e9a8a08d538171b342f4865d73f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e86183764723e48dd083dec54044676621451e9a8a08d538171b342f4865d73f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3400
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/RESPONSE-953-DATA-LEAKAGES-PHP.conf": {
+      "latest": "f4159a2c5a20bb049a49cd061fc47c255d289e3b25fc39931746b5c29588c4a0",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f4159a2c5a20bb049a49cd061fc47c255d289e3b25fc39931746b5c29588c4a0": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6129
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/RESPONSE-954-DATA-LEAKAGES-IIS.conf": {
+      "latest": "9a51265c85324d0e6e0088bc63fed2629c2ee2bde96c6eb2966d4d63371c5d2e",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9a51265c85324d0e6e0088bc63fed2629c2ee2bde96c6eb2966d4d63371c5d2e": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6128
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/RESPONSE-955-WEB-SHELLS.conf": {
+      "latest": "f8323b9c581b7a98065c5c8b10136afacd1fa2718bd8bac5f359a0821a669666",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f8323b9c581b7a98065c5c8b10136afacd1fa2718bd8bac5f359a0821a669666": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 19319
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/RESPONSE-956-DATA-LEAKAGES-RUBY.conf": {
+      "latest": "0eecba2e34cbc707bffef3c354c2016e18485ce199aaf3ded74273147ec92cf2",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "0eecba2e34cbc707bffef3c354c2016e18485ce199aaf3ded74273147ec92cf2": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3801
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/RESPONSE-959-BLOCKING-EVALUATION.conf": {
+      "latest": "f2f2ebc2b8e63823c9627bd8abe5f1e3debabdff7f775856bdf8cd575e5dfae7",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f2f2ebc2b8e63823c9627bd8abe5f1e3debabdff7f775856bdf8cd575e5dfae7": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8815
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/RESPONSE-980-CORRELATION.conf": {
+      "latest": "8a57cc168c99d0c5bca27edcc26b889582a50323117cd6a4b409e5afcd4b1fc8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8a57cc168c99d0c5bca27edcc26b889582a50323117cd6a4b409e5afcd4b1fc8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7598
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/ai-critical-artifacts.data": {
+      "latest": "9352bbfff2c5dd86311dfbefaf76a71597402a2eba9cad33bc736b3d2560311a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9352bbfff2c5dd86311dfbefaf76a71597402a2eba9cad33bc736b3d2560311a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1802
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/asp-dotnet-errors.data": {
+      "latest": "a3bb53002692e86fdb06e7045b64bc8f7c74972f824106f566ec48bd528884aa",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a3bb53002692e86fdb06e7045b64bc8f7c74972f824106f566ec48bd528884aa": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3755
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/crs-setup.conf": {
+      "latest": "4c70181b96aeae84b9024e2a69f90af7d221bb8edd38e043f9cbc7e753c9e66d",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4c70181b96aeae84b9024e2a69f90af7d221bb8edd38e043f9cbc7e753c9e66d": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 284
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/iis-errors.data": {
+      "latest": "3eac5008e5dee373d0b876e92405af04cc4ce0f73625e7510499f708b516aa40",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "3eac5008e5dee373d0b876e92405af04cc4ce0f73625e7510499f708b516aa40": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4441
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/java-classes.data": {
+      "latest": "e939e4af2b219a695f84d905cae484698718beabc0efdbe4236ae1d8dc9e2ca3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e939e4af2b219a695f84d905cae484698718beabc0efdbe4236ae1d8dc9e2ca3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2157
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/lfi-os-files.data": {
+      "latest": "2404760c4e8c49701d5a69498ea4bb623c313538787daa43a56f5e3b905aeee4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "2404760c4e8c49701d5a69498ea4bb623c313538787daa43a56f5e3b905aeee4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 18677
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/php-errors.data": {
+      "latest": "2c614f73c190bafa8cd4580fa54ac61f198ed295e23c390e318841888bf93dac",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "2c614f73c190bafa8cd4580fa54ac61f198ed295e23c390e318841888bf93dac": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 75748
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/php-function-names-933150.data": {
+      "latest": "0331ce6dbb5d72dff674ab713248ea392020c8cfaeaf868e4c284fdbb273fc8e",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "0331ce6dbb5d72dff674ab713248ea392020c8cfaeaf868e4c284fdbb273fc8e": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3342
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/php-variables.data": {
+      "latest": "07ffd3c28d5d79e18e3844352fc3dd122af7e0037dbfebe6ed4dad403e9a95de",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "07ffd3c28d5d79e18e3844352fc3dd122af7e0037dbfebe6ed4dad403e9a95de": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 610
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/restricted-files.data": {
+      "latest": "17b0ab9a5be2901a520e6f5821ba17b41372fae5224e314eccc0ba3b483c59e7",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "17b0ab9a5be2901a520e6f5821ba17b41372fae5224e314eccc0ba3b483c59e7": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 11366
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/ruby-errors.data": {
+      "latest": "a72c25e9cf0b51a0984efb5826b7ecf753de50fda36980bb676492451f56d728",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a72c25e9cf0b51a0984efb5826b7ecf753de50fda36980bb676492451f56d728": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2803
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/scanners-user-agents.data": {
+      "latest": "1a4ac901d8fb2f388db068b9c5dc07d3de4b41b832f5b1dfce5b89933ae968ce",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "1a4ac901d8fb2f388db068b9c5dc07d3de4b41b832f5b1dfce5b89933ae968ce": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4063
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/sql-errors.data": {
+      "latest": "ba9f3f7070f4c2c6c2d6165da06566f18aee19756c510ccde99aeff57fd5ca1a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ba9f3f7070f4c2c6c2d6165da06566f18aee19756c510ccde99aeff57fd5ca1a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4363
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/ssrf-no-scheme.data": {
+      "latest": "753805c3b3284a28c2d834c9ce32aab8f3d24257e66c2d64b3308bd8f4aacbd4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "753805c3b3284a28c2d834c9ce32aab8f3d24257e66c2d64b3308bd8f4aacbd4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1085
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/ssrf.data": {
+      "latest": "6305d2a07d3b7997112358a38986fe30c55faa11f9002c3479a687a718bfc66a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6305d2a07d3b7997112358a38986fe30c55faa11f9002c3479a687a718bfc66a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5428
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/unix-shell-aliases.data": {
+      "latest": "7860d692ba74be8465972e1c348d06b9ba41f61243406cfc7fed82db6fc26bee",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7860d692ba74be8465972e1c348d06b9ba41f61243406cfc7fed82db6fc26bee": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 192
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/unix-shell-builtins.data": {
+      "latest": "7c7b600b457b06940a440095cf594f0e28de1891020de9840fc9ea7cf1e00e57",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7c7b600b457b06940a440095cf594f0e28de1891020de9840fc9ea7cf1e00e57": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 138
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/unix-shell.data": {
+      "latest": "de5b0f7b6569e63706cdb68e3a185a26d1f28b2ee12023f4790c1b49bfe35e69",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "de5b0f7b6569e63706cdb68e3a185a26d1f28b2ee12023f4790c1b49bfe35e69": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 9228
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/web-shells-asp.data": {
+      "latest": "4ebbd5ab8fe4d10f18dd69b56e9e935eb861c1bf327893532221578feaa5c0cc",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4ebbd5ab8fe4d10f18dd69b56e9e935eb861c1bf327893532221578feaa5c0cc": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1067
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/web-shells-php.data": {
+      "latest": "6a9f64c8000c567b9bf87f183895526ecd689937f672f7ee2e7e0fb99668cefc",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6a9f64c8000c567b9bf87f183895526ecd689937f672f7ee2e7e0fb99668cefc": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 10082
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.30.0/windows-powershell-commands.data": {
+      "latest": "5055ffeb4ce22869dee0f611045991e64365e980bba68649f4468aea86476d93",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "5055ffeb4ce22869dee0f611045991e64365e980bba68649f4468aea86476d93": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7222
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-901-INITIALIZATION.conf": {
+      "latest": "12795c67b098ba725dcc65ae9934277f2ae965746714ac4033096f084243d0b7",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "12795c67b098ba725dcc65ae9934277f2ae965746714ac4033096f084243d0b7": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 21570
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-905-COMMON-EXCEPTIONS.conf": {
+      "latest": "3e7e9a3ba048f0fcebeefe2ab56ba3d78bba796582c492deeb8a0f6c4e613537",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "3e7e9a3ba048f0fcebeefe2ab56ba3d78bba796582c492deeb8a0f6c4e613537": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1640
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-911-METHOD-ENFORCEMENT.conf": {
+      "latest": "f01cc7d18fe1a0fff4733c97390378715bd7e63fb7dd0f5d29f57db2d40d365d",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f01cc7d18fe1a0fff4733c97390378715bd7e63fb7dd0f5d29f57db2d40d365d": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3116
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-913-SCANNER-DETECTION.conf": {
+      "latest": "12bc09aa528ee684cc7aac94c901685466776a97bbe6136677cbce0638656707",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "12bc09aa528ee684cc7aac94c901685466776a97bbe6136677cbce0638656707": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4658
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-920-PROTOCOL-ENFORCEMENT.conf": {
+      "latest": "86f9c6755907711c7e4e7ae7dd2c6ce665dd2d5612efc3366de618394ad5850f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "86f9c6755907711c7e4e7ae7dd2c6ce665dd2d5612efc3366de618394ad5850f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 69535
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-921-PROTOCOL-ATTACK.conf": {
+      "latest": "849285f009dd7adc1427e5eba2343e7bca1b3c7d85c7069049a6b9af5d096e9f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "849285f009dd7adc1427e5eba2343e7bca1b3c7d85c7069049a6b9af5d096e9f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 23944
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-922-MULTIPART-ATTACK.conf": {
+      "latest": "dd09f32b8aa24b1dd434277ed53098b66d32fcfc3e56195087e1ccc53b5f2461",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "dd09f32b8aa24b1dd434277ed53098b66d32fcfc3e56195087e1ccc53b5f2461": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7580
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-930-APPLICATION-ATTACK-LFI.conf": {
+      "latest": "b5924f59fc341bc1f3abddc5aad8068f8b3b49c1942575ca904771d7a070e7b5",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b5924f59fc341bc1f3abddc5aad8068f8b3b49c1942575ca904771d7a070e7b5": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 9538
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-931-APPLICATION-ATTACK-RFI.conf": {
+      "latest": "5581d00f9e534b27dfa6bc85d3af266717e96f223a57e0e3a1132ad5fab7a7d5",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "5581d00f9e534b27dfa6bc85d3af266717e96f223a57e0e3a1132ad5fab7a7d5": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 9696
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-932-APPLICATION-ATTACK-RCE.conf": {
+      "latest": "d9ec12d6634ba49778f52c66c24a65102281867c167bde0c41ed19d2a4263f61",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d9ec12d6634ba49778f52c66c24a65102281867c167bde0c41ed19d2a4263f61": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 209768
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-933-APPLICATION-ATTACK-PHP.conf": {
+      "latest": "f6cf828c0539e2227b87fd417e0531caa63697cb7004505f1ea9d73b3cdeb234",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f6cf828c0539e2227b87fd417e0531caa63697cb7004505f1ea9d73b3cdeb234": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 71032
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-934-APPLICATION-ATTACK-GENERIC.conf": {
+      "latest": "cd8a50be75538a34aba562c40a95a16b4842928f885473c8fd5ee963aa1d8edd",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "cd8a50be75538a34aba562c40a95a16b4842928f885473c8fd5ee963aa1d8edd": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 27141
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-941-APPLICATION-ATTACK-XSS.conf": {
+      "latest": "b35208ba7bbe9629275c03e0dccf8ef3ee6bd12b2f38273c6dfad5dd77c7839d",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b35208ba7bbe9629275c03e0dccf8ef3ee6bd12b2f38273c6dfad5dd77c7839d": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 55843
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-942-APPLICATION-ATTACK-SQLI.conf": {
+      "latest": "5c64cf3b30e24df416c2972f92b8b051f9c94e32e21e6730d4182f2614b47a97",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "5c64cf3b30e24df416c2972f92b8b051f9c94e32e21e6730d4182f2614b47a97": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 99023
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-943-APPLICATION-ATTACK-SESSION-FIXATION.conf": {
+      "latest": "4850deeca496edfe4491fe0a4423a1542c57c86f166b33d56765b1502f45ca81",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4850deeca496edfe4491fe0a4423a1542c57c86f166b33d56765b1502f45ca81": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6795
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-944-APPLICATION-ATTACK-JAVA.conf": {
+      "latest": "82530a66b3653fc4c42292d088634e14d8bf1e728b75ef943784b323fd3831df",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "82530a66b3653fc4c42292d088634e14d8bf1e728b75ef943784b323fd3831df": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 23624
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-949-BLOCKING-EVALUATION.conf": {
+      "latest": "3af7905dae958b35d395092efddeac37e64b9749b819c44f8fa8dfaf64d39706",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "3af7905dae958b35d395092efddeac37e64b9749b819c44f8fa8dfaf64d39706": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8089
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/REQUEST-999-COMMON-EXCEPTIONS-AFTER.conf": {
+      "latest": "88faa3d3fe781f7e4b6e55f01efb5c3267fd066c4f79bc5a382cd8853bb35372",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "88faa3d3fe781f7e4b6e55f01efb5c3267fd066c4f79bc5a382cd8853bb35372": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4813
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/RESPONSE-950-DATA-LEAKAGES.conf": {
+      "latest": "233ddfbad2fd06e5caf5e24952016e00271f43089fbe9bb9e7c05a65c91d088a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "233ddfbad2fd06e5caf5e24952016e00271f43089fbe9bb9e7c05a65c91d088a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6630
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/RESPONSE-951-DATA-LEAKAGES-SQL.conf": {
+      "latest": "db5408054685bc2473d558d9e6767d4025c7e6356aba1e3cd61d3f1960a7ecd3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "db5408054685bc2473d558d9e6767d4025c7e6356aba1e3cd61d3f1960a7ecd3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 19931
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/RESPONSE-952-DATA-LEAKAGES-JAVA.conf": {
+      "latest": "b0338ec25708ead2979ed2005802d9987e9372c7b15fa6f6594119068249ea34",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b0338ec25708ead2979ed2005802d9987e9372c7b15fa6f6594119068249ea34": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3400
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/RESPONSE-953-DATA-LEAKAGES-PHP.conf": {
+      "latest": "fb56cedb9d32c16447beac02ce0fbb187679b06d8a96d070e9b9789b101e8ee3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "fb56cedb9d32c16447beac02ce0fbb187679b06d8a96d070e9b9789b101e8ee3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7129
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/RESPONSE-954-DATA-LEAKAGES-IIS.conf": {
+      "latest": "df325b33f8049a780b8fd70a007b2e1021c461b85f2769f32f1dfa273439e4ca",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "df325b33f8049a780b8fd70a007b2e1021c461b85f2769f32f1dfa273439e4ca": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6128
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/RESPONSE-955-WEB-SHELLS.conf": {
+      "latest": "4f61e474d81c3e44fb09c9b0ab55933046bdf79721cc89cae8ed9ed322b80ca8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4f61e474d81c3e44fb09c9b0ab55933046bdf79721cc89cae8ed9ed322b80ca8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 19319
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/RESPONSE-956-DATA-LEAKAGES-RUBY.conf": {
+      "latest": "92d38e4804cb7c77403f16672220f6e8e883ca528b695a221b0cd3c5ace94f60",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "92d38e4804cb7c77403f16672220f6e8e883ca528b695a221b0cd3c5ace94f60": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3801
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/RESPONSE-959-BLOCKING-EVALUATION.conf": {
+      "latest": "2c094884d34b88fcbb287409626e786872697677a2840fea9e46c765d14d553a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "2c094884d34b88fcbb287409626e786872697677a2840fea9e46c765d14d553a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8815
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/RESPONSE-980-CORRELATION.conf": {
+      "latest": "76138c83f196cc346f377f79fcf84f905321c5890c84f996f71cdeed54be854a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "76138c83f196cc346f377f79fcf84f905321c5890c84f996f71cdeed54be854a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7598
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/ai-critical-artifacts.data": {
+      "latest": "9352bbfff2c5dd86311dfbefaf76a71597402a2eba9cad33bc736b3d2560311a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9352bbfff2c5dd86311dfbefaf76a71597402a2eba9cad33bc736b3d2560311a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1802
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/asp-dotnet-errors.data": {
+      "latest": "a3bb53002692e86fdb06e7045b64bc8f7c74972f824106f566ec48bd528884aa",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a3bb53002692e86fdb06e7045b64bc8f7c74972f824106f566ec48bd528884aa": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3755
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/crs-setup.conf": {
+      "latest": "cb7b7cd302421534f3cb790eaecba05ad6b67c7b29d3693ce1efcdab346232c4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "cb7b7cd302421534f3cb790eaecba05ad6b67c7b29d3693ce1efcdab346232c4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 284
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/iis-errors.data": {
+      "latest": "3eac5008e5dee373d0b876e92405af04cc4ce0f73625e7510499f708b516aa40",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "3eac5008e5dee373d0b876e92405af04cc4ce0f73625e7510499f708b516aa40": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4441
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/java-classes.data": {
+      "latest": "e939e4af2b219a695f84d905cae484698718beabc0efdbe4236ae1d8dc9e2ca3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e939e4af2b219a695f84d905cae484698718beabc0efdbe4236ae1d8dc9e2ca3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2157
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/lfi-os-files.data": {
+      "latest": "97c643710e88d9ff3ad9bf2464fd1e812550048167d95fadf17bcbc40a7b305d",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "97c643710e88d9ff3ad9bf2464fd1e812550048167d95fadf17bcbc40a7b305d": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 18688
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/php-errors.data": {
+      "latest": "7c550095c15bd163816ffe524e68689013db070509273f95c58d5e1ba5f75820",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7c550095c15bd163816ffe524e68689013db070509273f95c58d5e1ba5f75820": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 75887
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/php-function-names-933150.data": {
+      "latest": "51d2f172770bb97191ebfc3195e3a0bdab979e40edd47b718baa05a00042eaf3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "51d2f172770bb97191ebfc3195e3a0bdab979e40edd47b718baa05a00042eaf3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3504
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/php-variables.data": {
+      "latest": "07ffd3c28d5d79e18e3844352fc3dd122af7e0037dbfebe6ed4dad403e9a95de",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "07ffd3c28d5d79e18e3844352fc3dd122af7e0037dbfebe6ed4dad403e9a95de": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 610
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/restricted-files.data": {
+      "latest": "e03d772a4607931e9d2060aa8856ac489ed3160f994f18401b9ba22bef1f390f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e03d772a4607931e9d2060aa8856ac489ed3160f994f18401b9ba22bef1f390f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 11378
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/ruby-errors.data": {
+      "latest": "a72c25e9cf0b51a0984efb5826b7ecf753de50fda36980bb676492451f56d728",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a72c25e9cf0b51a0984efb5826b7ecf753de50fda36980bb676492451f56d728": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2803
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/sql-errors.data": {
+      "latest": "db82d4d8f07b41d9f8ec664f11f1e2646fd3bca63883af5c065ff2ad09f210a7",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "db82d4d8f07b41d9f8ec664f11f1e2646fd3bca63883af5c065ff2ad09f210a7": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4387
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/ssrf-no-scheme.data": {
+      "latest": "753805c3b3284a28c2d834c9ce32aab8f3d24257e66c2d64b3308bd8f4aacbd4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "753805c3b3284a28c2d834c9ce32aab8f3d24257e66c2d64b3308bd8f4aacbd4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1085
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/ssrf.data": {
+      "latest": "6305d2a07d3b7997112358a38986fe30c55faa11f9002c3479a687a718bfc66a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6305d2a07d3b7997112358a38986fe30c55faa11f9002c3479a687a718bfc66a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5428
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/unix-shell-aliases.data": {
+      "latest": "7860d692ba74be8465972e1c348d06b9ba41f61243406cfc7fed82db6fc26bee",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7860d692ba74be8465972e1c348d06b9ba41f61243406cfc7fed82db6fc26bee": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 192
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/unix-shell-builtins.data": {
+      "latest": "7c7b600b457b06940a440095cf594f0e28de1891020de9840fc9ea7cf1e00e57",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7c7b600b457b06940a440095cf594f0e28de1891020de9840fc9ea7cf1e00e57": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 138
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/unix-shell.data": {
+      "latest": "de5b0f7b6569e63706cdb68e3a185a26d1f28b2ee12023f4790c1b49bfe35e69",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "de5b0f7b6569e63706cdb68e3a185a26d1f28b2ee12023f4790c1b49bfe35e69": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 9228
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/web-shells-asp.data": {
+      "latest": "4ebbd5ab8fe4d10f18dd69b56e9e935eb861c1bf327893532221578feaa5c0cc",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4ebbd5ab8fe4d10f18dd69b56e9e935eb861c1bf327893532221578feaa5c0cc": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1067
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/4.31.0/web-shells-php.data": {
+      "latest": "6a9f64c8000c567b9bf87f183895526ecd689937f672f7ee2e7e0fb99668cefc",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6a9f64c8000c567b9bf87f183895526ecd689937f672f7ee2e7e0fb99668cefc": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 10082
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-901-INITIALIZATION.conf": {
+      "latest": "4a27b595f5c6760fbbbaaa83fbac5453c440ebbca4a4a80e655aa625b93f40b8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4a27b595f5c6760fbbbaaa83fbac5453c440ebbca4a4a80e655aa625b93f40b8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 13066
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-905-COMMON-EXCEPTIONS.conf": {
+      "latest": "1847b6cd6cd1e37e5c2650fdda76aeab177d56239a8c30cfb921b8c28ec24820",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "1847b6cd6cd1e37e5c2650fdda76aeab177d56239a8c30cfb921b8c28ec24820": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1599
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-911-METHOD-ENFORCEMENT.conf": {
+      "latest": "74c13eedd4c169114e60677e4bebfdca1c466a91a1a3567eec767a7ae443ee4f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "74c13eedd4c169114e60677e4bebfdca1c466a91a1a3567eec767a7ae443ee4f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2668
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-913-SCANNER-DETECTION.conf": {
+      "latest": "90b39c3998eda93c227664a7860ea8ef508c22603a6116434f0e1d3e4d4b5269",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "90b39c3998eda93c227664a7860ea8ef508c22603a6116434f0e1d3e4d4b5269": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6567
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-920-PROTOCOL-ENFORCEMENT.conf": {
+      "latest": "7b72577dc38a445411faf23ba1c8ab1462fb49bf953b8345711a2867eeb6994b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7b72577dc38a445411faf23ba1c8ab1462fb49bf953b8345711a2867eeb6994b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 57076
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-921-PROTOCOL-ATTACK.conf": {
+      "latest": "8aaef9c4f96bf3640aea503eb9343668b7c5dd94759dcfb4b11fd8ec62b7a3a4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8aaef9c4f96bf3640aea503eb9343668b7c5dd94759dcfb4b11fd8ec62b7a3a4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 20104
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-922-MULTIPART-ATTACK.conf": {
+      "latest": "d1d8352e29915de0b93adca91646830cf33039e56bc1835c745e4989a640cd51",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d1d8352e29915de0b93adca91646830cf33039e56bc1835c745e4989a640cd51": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4468
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-930-APPLICATION-ATTACK-LFI.conf": {
+      "latest": "8a7a67b577ecf3cc1c9af97884c9746e71d01d0e4338d9fc064ee0d610aba0a7",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8a7a67b577ecf3cc1c9af97884c9746e71d01d0e4338d9fc064ee0d610aba0a7": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7669
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-931-APPLICATION-ATTACK-RFI.conf": {
+      "latest": "9a8655e7cef8b1de86190cd91eb65f9c42cd6e0f8f7b425f89bf47baa0a36537",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9a8655e7cef8b1de86190cd91eb65f9c42cd6e0f8f7b425f89bf47baa0a36537": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8462
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-932-APPLICATION-ATTACK-RCE.conf": {
+      "latest": "ef13d9fa5dbd344bc0fd88cf76fec86eac23a36125ae2165077307a2b11259dd",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ef13d9fa5dbd344bc0fd88cf76fec86eac23a36125ae2165077307a2b11259dd": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 113447
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-933-APPLICATION-ATTACK-PHP.conf": {
+      "latest": "b8b8a65d322cc542967f1418f2c20b2227d41e59da3fc9549e571abc608d8cdb",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b8b8a65d322cc542967f1418f2c20b2227d41e59da3fc9549e571abc608d8cdb": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 34292
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-934-APPLICATION-ATTACK-GENERIC.conf": {
+      "latest": "7ef626b1b5d7be1b1dfecf0ff7ec31bc2a29a145ff3eb0e6597af003238182dc",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7ef626b1b5d7be1b1dfecf0ff7ec31bc2a29a145ff3eb0e6597af003238182dc": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 19660
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-941-APPLICATION-ATTACK-XSS.conf": {
+      "latest": "0ad1befbb8c2d96b71534f0cf6e8c72f17f307d0017825ee9b0af509b34656c0",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "0ad1befbb8c2d96b71534f0cf6e8c72f17f307d0017825ee9b0af509b34656c0": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 48186
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-942-APPLICATION-ATTACK-SQLI.conf": {
+      "latest": "8c999e1033b10e73d4b473bd6d4f179fe2c197fd100db772bbff5f8683e216c9",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8c999e1033b10e73d4b473bd6d4f179fe2c197fd100db772bbff5f8683e216c9": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 91914
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-943-APPLICATION-ATTACK-SESSION-FIXATION.conf": {
+      "latest": "984a46a3c1b90e8b18da1700f4271e999542ff7f3abba725fc7518f7cd9f4712",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "984a46a3c1b90e8b18da1700f4271e999542ff7f3abba725fc7518f7cd9f4712": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5086
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-944-APPLICATION-ATTACK-JAVA.conf": {
+      "latest": "f47419c138364aace0f9f2a3329edc7279f30457d98c9dc77e3166102398dfbd",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f47419c138364aace0f9f2a3329edc7279f30457d98c9dc77e3166102398dfbd": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 21804
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/REQUEST-949-BLOCKING-EVALUATION.conf": {
+      "latest": "6cb9d3ee4daf17b5357cf608400003fd38e9da648711169a9c41b3c33c435ed8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6cb9d3ee4daf17b5357cf608400003fd38e9da648711169a9c41b3c33c435ed8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6575
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/RESPONSE-950-DATA-LEAKAGES.conf": {
+      "latest": "3eb0b420f828fd6d4d6572baf91e8ad022a49c7ee9887594fd5b8cd63bc8873c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "3eb0b420f828fd6d4d6572baf91e8ad022a49c7ee9887594fd5b8cd63bc8873c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4373
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/RESPONSE-951-DATA-LEAKAGES-SQL.conf": {
+      "latest": "e6813800aa2fa15e3a0bcb11857c411a4961854dc21878ec8bbffada26968375",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e6813800aa2fa15e3a0bcb11857c411a4961854dc21878ec8bbffada26968375": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 14843
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/RESPONSE-952-DATA-LEAKAGES-JAVA.conf": {
+      "latest": "bffc74dbeb3fce8ff498152a79c52fa25f7c6c469346ce3d2cf1ab9d689cdf9e",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "bffc74dbeb3fce8ff498152a79c52fa25f7c6c469346ce3d2cf1ab9d689cdf9e": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3313
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/RESPONSE-953-DATA-LEAKAGES-PHP.conf": {
+      "latest": "996852797b9c75b98be2b9e7b02bca877378942242b3fd8ac1872c815e0fcacd",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "996852797b9c75b98be2b9e7b02bca877378942242b3fd8ac1872c815e0fcacd": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5037
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/RESPONSE-954-DATA-LEAKAGES-IIS.conf": {
+      "latest": "40ef63ab68931dd3d52e3cfed6caee004b68d9928f55f10e0b127f16322642ed",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "40ef63ab68931dd3d52e3cfed6caee004b68d9928f55f10e0b127f16322642ed": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4765
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/RESPONSE-955-WEB-SHELLS.conf": {
+      "latest": "1a67805308811180daf88f4409561445b890a8dd9c172bc05749c83eb8956460",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "1a67805308811180daf88f4409561445b890a8dd9c172bc05749c83eb8956460": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 16682
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/RESPONSE-959-BLOCKING-EVALUATION.conf": {
+      "latest": "d6058f8a9a3f9623b83380c098e253a0ecc3144a339e182efa24b583ccfa3902",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d6058f8a9a3f9623b83380c098e253a0ecc3144a339e182efa24b583ccfa3902": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7249
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/RESPONSE-980-CORRELATION.conf": {
+      "latest": "7a3f827bcc561bd8c13bd7ff19dd1e1382844286d5ca13f7eda22461da8a3bc5",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7a3f827bcc561bd8c13bd7ff19dd1e1382844286d5ca13f7eda22461da8a3bc5": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 6742
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/crawlers-user-agents.data": {
+      "latest": "198114cc75838f5cce81a937fd6eb1b44305e0da3e731e31e545e24db04bb9c8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "198114cc75838f5cce81a937fd6eb1b44305e0da3e731e31e545e24db04bb9c8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2134
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/crs-setup.conf": {
+      "latest": "7a80c9d46a00cd25b1071dfef7617f7aefc9ca2ce95603a0287a64b2ee072f48",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7a80c9d46a00cd25b1071dfef7617f7aefc9ca2ce95603a0287a64b2ee072f48": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 196
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/iis-errors.data": {
+      "latest": "b14193bd4f3306da296dfde284d3d536f3bd7de38c5635ad2379289ee18b48b2",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b14193bd4f3306da296dfde284d3d536f3bd7de38c5635ad2379289ee18b48b2": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4215
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/java-classes.data": {
+      "latest": "58364828a32bf7caafae184996b10e52fdcef7f570b41f8c16b0683db2d42167",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "58364828a32bf7caafae184996b10e52fdcef7f570b41f8c16b0683db2d42167": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1699
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/java-code-leakages.data": {
+      "latest": "cef3ac262bd5aff61eff1ed783ced149041bd44667cfd68a224d765b91a4660a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "cef3ac262bd5aff61eff1ed783ced149041bd44667cfd68a224d765b91a4660a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 264
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/java-errors.data": {
+      "latest": "ddc0c0f6f7f9ed4be844b725f73bda72c6a12712a0a7e1e15f5343f429611160",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ddc0c0f6f7f9ed4be844b725f73bda72c6a12712a0a7e1e15f5343f429611160": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 240
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/lfi-os-files.data": {
+      "latest": "6dceddeb870a0e70166b29e59551a51264a400bea7b33fa4ac921e100d6e16ae",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6dceddeb870a0e70166b29e59551a51264a400bea7b33fa4ac921e100d6e16ae": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 11677
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/php-config-directives.data": {
+      "latest": "c4de571a22b121ca33acb6e9b10f4dab5c6954c5306f7f93eb6334a86e54eff6",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "c4de571a22b121ca33acb6e9b10f4dab5c6954c5306f7f93eb6334a86e54eff6": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 12765
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/php-errors-pl2.data": {
+      "latest": "4f9f36e3efba569b7d5de11e7f76152027c32c2ce89262b5ba0594960690d3a0",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4f9f36e3efba569b7d5de11e7f76152027c32c2ce89262b5ba0594960690d3a0": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 126
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/php-errors.data": {
+      "latest": "013a86a507e4ef6903cc585f4cb0c062436ac8c9099eeb85a9ce84418de48bca",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "013a86a507e4ef6903cc585f4cb0c062436ac8c9099eeb85a9ce84418de48bca": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 75836
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/php-function-names-933150.data": {
+      "latest": "2d5b5c300839de027daca356b7755039c1c3f6b0b85a7edad94bf22217b6f544",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "2d5b5c300839de027daca356b7755039c1c3f6b0b85a7edad94bf22217b6f544": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 683
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/php-function-names-933151.data": {
+      "latest": "f8083cafa74b8746f8238411801655cae792de0b2895bffb340bac521b3875eb",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f8083cafa74b8746f8238411801655cae792de0b2895bffb340bac521b3875eb": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 21942
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/php-variables.data": {
+      "latest": "07ffd3c28d5d79e18e3844352fc3dd122af7e0037dbfebe6ed4dad403e9a95de",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "07ffd3c28d5d79e18e3844352fc3dd122af7e0037dbfebe6ed4dad403e9a95de": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 610
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/restricted-files.data": {
+      "latest": "1c3123b2cbbe09e48da4d901e4f4ac6ed76c7d7a896017f74333847db0be965c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "1c3123b2cbbe09e48da4d901e4f4ac6ed76c7d7a896017f74333847db0be965c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3871
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/restricted-upload.data": {
+      "latest": "9d6565e2b95f2f382a102bdf5c24056354b507ea9923954480a2c14f84dec93e",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9d6565e2b95f2f382a102bdf5c24056354b507ea9923954480a2c14f84dec93e": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 390
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/scanners-headers.data": {
+      "latest": "c32b2bdd5db260ddd4a94e9ad6cbb0afe2f7fe3f83ae1d3e7265b3f3794ab970",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "c32b2bdd5db260ddd4a94e9ad6cbb0afe2f7fe3f83ae1d3e7265b3f3794ab970": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 216
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/scanners-urls.data": {
+      "latest": "28c12103022af25a6a27139c81ed772adee41db13e776976d7527e650ba01b4c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "28c12103022af25a6a27139c81ed772adee41db13e776976d7527e650ba01b4c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 418
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/scanners-user-agents.data": {
+      "latest": "e89148b6511e4b3ed75acdd97c55027de19306e293dd6c3c15710cb0098fe9f4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e89148b6511e4b3ed75acdd97c55027de19306e293dd6c3c15710cb0098fe9f4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5422
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/scripting-user-agents.data": {
+      "latest": "d7051e95013de1c626a5871426b9bb8c01309a48cf7fda67c97662b58f02fbe8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d7051e95013de1c626a5871426b9bb8c01309a48cf7fda67c97662b58f02fbe8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1446
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/sql-errors.data": {
+      "latest": "9aefb4ccc771b16ba3fda1fa0e1ee2be8858b4145412904d1fdfac42bf4d6c3f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9aefb4ccc771b16ba3fda1fa0e1ee2be8858b4145412904d1fdfac42bf4d6c3f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4267
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/ssrf.data": {
+      "latest": "bacb633d5ed724fd3552a11af66a6fe8e73e16309dd2ea59f059161e4a31dce3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "bacb633d5ed724fd3552a11af66a6fe8e73e16309dd2ea59f059161e4a31dce3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 4542
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/unix-shell.data": {
+      "latest": "8cd30bf37db66725ea5401cdf08c1f9a8e7e0eec48706b1117b1de90187e94af",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8cd30bf37db66725ea5401cdf08c1f9a8e7e0eec48706b1117b1de90187e94af": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7475
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/web-shells-php.data": {
+      "latest": "a6066bb0e0f37abd4c32e0fc75b116e120860fb9531839e70960880b5c93381f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a6066bb0e0f37abd4c32e0fc75b116e120860fb9531839e70960880b5c93381f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8264
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/crs/windows-powershell-commands.data": {
+      "latest": "5055ffeb4ce22869dee0f611045991e64365e980bba68649f4468aea86476d93",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "5055ffeb4ce22869dee0f611045991e64365e980bba68649f4468aea86476d93": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7222
+        }
+      },
+      "visibility": "public"
+    },
+    "appsec/disposable_email_domains.data": {
+      "latest": "be9d234effbae1bcacd79b6dd1ec2d66226429d28d3b02add8cebf37a054c5ad",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "be9d234effbae1bcacd79b6dd1ec2d66226429d28d3b02add8cebf37a054c5ad": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1064183
+        }
+      },
+      "visibility": "public"
+    },
+    "custom-bot-detections/codecs-v1.js": {
+      "latest": "943df173b60ff6fe86edbec949d817a9ed7bb1b94c65dc8e2b0eb61456023e8e",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "943df173b60ff6fe86edbec949d817a9ed7bb1b94c65dc8e2b0eb61456023e8e": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2473
+        }
+      },
+      "visibility": "public"
+    },
+    "custom-bot-detections/cpu-arch-v1.js": {
+      "latest": "4ad1aea1b711cef627cb58e540d41a6b1fdccefdea704ccb77cdd649f184c186",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "4ad1aea1b711cef627cb58e540d41a6b1fdccefdea704ccb77cdd649f184c186": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1328
+        }
+      },
+      "visibility": "public"
+    },
+    "custom-bot-detections/cpu-arch-v1.wat": {
+      "latest": "96e733f6e94c494226faa9d45bab594d0118c9010861fd01c464e371b0e7bc37",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "96e733f6e94c494226faa9d45bab594d0118c9010861fd01c464e371b0e7bc37": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 748
+        }
+      },
+      "visibility": "public"
+    },
+    "custom-bot-detections/fonts-v1.js": {
+      "latest": "668da148ed3732f0fb983c04c398d516c485e298fe90a3bf2a2e1d75ab966405",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "668da148ed3732f0fb983c04c398d516c485e298fe90a3bf2a2e1d75ab966405": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5508
+        }
+      },
+      "visibility": "public"
+    },
+    "web/admin_interfaces.txt": {
+      "latest": "a6c9702f39f996945cb28713ed1e20d8cef69c6a9c5d7a07e4605c9e67dde44d",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a6c9702f39f996945cb28713ed1e20d8cef69c6a9c5d7a07e4605c9e67dde44d": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 688
+        }
+      },
+      "visibility": "public"
+    },
+    "web/backdoors.txt": {
+      "latest": "79a4d8f88d7de2edd446bbc7acea2a853ab6fbfcb868e2bce3b1e39739fde1e2",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "79a4d8f88d7de2edd446bbc7acea2a853ab6fbfcb868e2bce3b1e39739fde1e2": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2740
+        }
+      },
+      "visibility": "public"
+    },
+    "web/bad_user_agents.regex.txt": {
+      "latest": "94d7cfa33f4ed0bd120dcf1af990bc519cbd7b0bfa17570918c4afff90fd8e2b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "94d7cfa33f4ed0bd120dcf1af990bc519cbd7b0bfa17570918c4afff90fd8e2b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7500
+        }
+      },
+      "visibility": "public"
+    },
+    "web/bad_user_agents.txt": {
+      "latest": "813a47c791a74e179c07876a6210c42039c200e5d36185bac4216c716051fa58",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "813a47c791a74e179c07876a6210c42039c200e5d36185bac4216c716051fa58": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5571
+        }
+      },
+      "visibility": "public"
+    },
+    "web/jira_cve_2021-26086.txt": {
+      "latest": "e72fe2cbfbcda9cc27e6be508054db45aa0bb8349c670ea1256c5f987f8af4ed",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e72fe2cbfbcda9cc27e6be508054db45aa0bb8349c670ea1256c5f987f8af4ed": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 749
+        }
+      },
+      "visibility": "public"
+    },
+    "web/log4j2_cve_2021_44228.txt": {
+      "latest": "2c01a9fb9f8f27f3901eb0e194457af0684accaaa291db3bf9db1408e96ad4a3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "2c01a9fb9f8f27f3901eb0e194457af0684accaaa291db3bf9db1408e96ad4a3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1432
+        }
+      },
+      "visibility": "public"
+    },
+    "web/path_traversal.txt": {
+      "latest": "361ab570962fa2bf129957fb3c9d931ab17b6d11670852b8075930813b8ea499",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "361ab570962fa2bf129957fb3c9d931ab17b6d11670852b8075930813b8ea499": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 448
+        }
+      },
+      "visibility": "public"
+    },
+    "web/sensitive_data.txt": {
+      "latest": "a91e773c68905c695312537a69aeb5d3a9923661e959a8f85af08f1af4c231a4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a91e773c68905c695312537a69aeb5d3a9923661e959a8f85af08f1af4c231a4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1361
+        }
+      },
+      "visibility": "public"
+    },
+    "web/sqli_probe_patterns.txt": {
+      "latest": "ec59ad6e6c523c98a7c3859d25ed22c4a798346efbd43d95c85ed3215b2be923",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ec59ad6e6c523c98a7c3859d25ed22c4a798346efbd43d95c85ed3215b2be923": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 249
+        }
+      },
+      "visibility": "public"
+    },
+    "web/technology_probing.json": {
+      "latest": "cd236e2a6ee3535ecf3f8ed6979f5b87a8e22a229b00984dd0f4d4ddefa92368",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "cd236e2a6ee3535ecf3f8ed6979f5b87a8e22a229b00984dd0f4d4ddefa92368": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 38810
+        }
+      },
+      "visibility": "public"
+    },
+    "web/thinkphp_cve_2018-20062.txt": {
+      "latest": "cf1c75ce2e89d5a982ff37ee8da477cfcef9744492be31ab9464c36a0cd489c5",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "cf1c75ce2e89d5a982ff37ee8da477cfcef9744492be31ab9464c36a0cd489c5": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 935
+        }
+      },
+      "visibility": "public"
+    },
+    "web/trendy_cves.txt": {
+      "latest": "d2275d4d8df1ecba2fce5a309a8fe33e360cf246055ee5903d0b351b0860b4ad",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d2275d4d8df1ecba2fce5a309a8fe33e360cf246055ee5903d0b351b0860b4ad": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 571
+        }
+      },
+      "visibility": "public"
+    },
+    "web/trendy_cves_uris.json": {
+      "latest": "0c327d6fef8e5d5791e7efb29fe8d24093b522f3dd849ae37f7aea9155d50170",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "0c327d6fef8e5d5791e7efb29fe8d24093b522f3dd849ae37f7aea9155d50170": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1989
+        }
+      },
+      "visibility": "public"
+    },
+    "web/xss_probe_patterns.txt": {
+      "latest": "d3bbc4c0716e79a4c6e8af2f6546a6a9d23ba8268f27e6cad9abd24e8cbfc31b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d3bbc4c0716e79a4c6e8af2f6546a6a9d23ba8268f27e6cad9abd24e8cbfc31b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 274
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/cookiebot_ips.txt": {
+      "latest": "765de3df770adafa9c5bd39bd49aefe26a244e507d4ff215fd17201e673741c8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "765de3df770adafa9c5bd39bd49aefe26a244e507d4ff215fd17201e673741c8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 279
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/ahrefs.json": {
+      "latest": "204df6a7bf65356f6409c736e9b295be0dc6d1e6b57577b1e511d3117f7fdabd",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "204df6a7bf65356f6409c736e9b295be0dc6d1e6b57577b1e511d3117f7fdabd": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1696
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/amazonbot.json": {
+      "latest": "66c836982d88410dda4c15c522f1501e7314d607a60becaeb23f975f81f333fb",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "66c836982d88410dda4c15c522f1501e7314d607a60becaeb23f975f81f333fb": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 145
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/anthropic.json": {
+      "latest": "7060fd4532e68748d42b07763c5531b27d57bf042ec1eb98be58bb9a596e9d26",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7060fd4532e68748d42b07763c5531b27d57bf042ec1eb98be58bb9a596e9d26": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 562
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/applebot.json": {
+      "latest": "8c592b762c221840f09a77ab65e7e506942b3fd602748d7a247125c6e9e2c9e4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8c592b762c221840f09a77ab65e7e506942b3fd602748d7a247125c6e9e2c9e4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 138
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/babbar.json": {
+      "latest": "6b44e95a98eeb33079bb85a6c989a9149fbae3f923b8f902685dae9b189a632b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6b44e95a98eeb33079bb85a6c989a9149fbae3f923b8f902685dae9b189a632b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 145
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/baidu.json": {
+      "latest": "df62a846b4219b2041ec4df9015516b61dd56fddc4a1109a505227228a8014dc",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "df62a846b4219b2041ec4df9015516b61dd56fddc4a1109a505227228a8014dc": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 155
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/bingbot.json": {
+      "latest": "f249bcd9706c5ededf69202c46163dbefd829813ddbf98c1d81a2680a75f052d",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f249bcd9706c5ededf69202c46163dbefd829813ddbf98c1d81a2680a75f052d": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 193
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/commoncrawl.json": {
+      "latest": "50c6f1dfa15eb05f07bede535b92d286cc57db5e0a0b9c51f5eed632dafae214",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "50c6f1dfa15eb05f07bede535b92d286cc57db5e0a0b9c51f5eed632dafae214": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 227
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/cookiebot.json": {
+      "latest": "d43c2a346b2724f6d5fc67b91aa1ad54c54099745d659a8c65631f1421094875",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d43c2a346b2724f6d5fc67b91aa1ad54c54099745d659a8c65631f1421094875": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 392
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/datadog.json": {
+      "latest": "c0b38636483c2305a6e2e9a8bdcad619bcbbfd14d2b0f9af3c12d006816c23d3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "c0b38636483c2305a6e2e9a8bdcad619bcbbfd14d2b0f9af3c12d006816c23d3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2138
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/discord.json": {
+      "latest": "a05a6b616d110477afaf3fc0450aeb9002eda4921d1111f698699af5a39414ac",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a05a6b616d110477afaf3fc0450aeb9002eda4921d1111f698699af5a39414ac": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 197
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/duckassistbot.json": {
+      "latest": "3076e6478fe64d8601d7e94dcb5623831f90600d358187989c304984a2508547",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "3076e6478fe64d8601d7e94dcb5623831f90600d358187989c304984a2508547": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 9497
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/duckduckbot.json": {
+      "latest": "0fb3d218f52053cc69b99f0a3da9a6f4207cb82903f3e7d4b6392580f0914260",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "0fb3d218f52053cc69b99f0a3da9a6f4207cb82903f3e7d4b6392580f0914260": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 9313
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/flipboard.json": {
+      "latest": "001588bae4f9628aa993dbbc29e65cef58208a170e899bd38eafd7f20f64f9b8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "001588bae4f9628aa993dbbc29e65cef58208a170e899bd38eafd7f20f64f9b8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2755
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/google-adsbot.json": {
+      "latest": "71c6a6120952cccbfc763d5d2b8b0b6c5aa0d44ac9069c7611d95f8bccbbe84b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "71c6a6120952cccbfc763d5d2b8b0b6c5aa0d44ac9069c7611d95f8bccbbe84b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 307
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/googlebot.json": {
+      "latest": "ad331494d05c48e6515c12ae42334fcf5484224a620667c6dd409074c66afc86",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ad331494d05c48e6515c12ae42334fcf5484224a620667c6dd409074c66afc86": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 175
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/googleother.json": {
+      "latest": "a4bad2bd41ca4b9d4026f35eb760bd034e569ac96fd284a82b1c52cce05067a7",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a4bad2bd41ca4b9d4026f35eb760bd034e569ac96fd284a82b1c52cce05067a7": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 202
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/gptbot.json": {
+      "latest": "f82c7458fac61cf834479b4f272ce6a079d9ddc7fbc27010e0f691c511c57fce",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f82c7458fac61cf834479b4f272ce6a079d9ddc7fbc27010e0f691c511c57fce": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 428
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/iframely.json": {
+      "latest": "68fb2a1b9ae7892fa210eca802272921a8fa118ac5fc4187a9212f66d429b1e3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "68fb2a1b9ae7892fa210eca802272921a8fa118ac5fc4187a9212f66d429b1e3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 867
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/internet-archive.json": {
+      "latest": "21ef49a413745577dcf2e88b05b9c89e624c43b2127d57121c0a09f804049133",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "21ef49a413745577dcf2e88b05b9c89e624c43b2127d57121c0a09f804049133": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 180
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/linkedin.json": {
+      "latest": "bba411fd702d6d3de33c2f4b07db4f906a793e9152bcd1dd6f42ed5c0c55d7c0",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "bba411fd702d6d3de33c2f4b07db4f906a793e9152bcd1dd6f42ed5c0c55d7c0": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 156
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/lumar.json": {
+      "latest": "e96ac18eecff3e21dd147ec5891501b0076a80a28b82d3476fc3f939533d6185",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e96ac18eecff3e21dd147ec5891501b0076a80a28b82d3476fc3f939533d6185": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 1569
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/mediapartners-google.json": {
+      "latest": "de5016df69c30ec1057698b9189f40c434212b8354d761abd8af91e5401bcfaf",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "de5016df69c30ec1057698b9189f40c434212b8354d761abd8af91e5401bcfaf": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 287
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/meta-asn.json": {
+      "latest": "5f42911a59953cce2b31953920a7b10d6e6c8c6747c3d9197d95cb8b2c8e7713",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "5f42911a59953cce2b31953920a7b10d6e6c8c6747c3d9197d95cb8b2c8e7713": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 403
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/meta.json": {
+      "latest": "0faa551ac2b43eaf807e32d02522a3df6a434dbd02538fcf7a1f7d18358c077e",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "0faa551ac2b43eaf807e32d02522a3df6a434dbd02538fcf7a1f7d18358c077e": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 314
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/mistralai-index.json": {
+      "latest": "a1a39bdea7ee1e0fe0311e0d45bd6b53b800b0bdefa49b5958ba1b0f8b558c89",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a1a39bdea7ee1e0fe0311e0d45bd6b53b800b0bdefa49b5958ba1b0f8b558c89": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 186
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/mistralai-user.json": {
+      "latest": "b2e485fbb7f6882ed6324c40166eb18abe252f3eb4f9a9fdd747954e6b4e2572",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b2e485fbb7f6882ed6324c40166eb18abe252f3eb4f9a9fdd747954e6b4e2572": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 244
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/naver.json": {
+      "latest": "99bb2526259f29185654d68f5a20b5e0232f10f77b19f3aa059ea3e19f2c3b56",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "99bb2526259f29185654d68f5a20b5e0232f10f77b19f3aa059ea3e19f2c3b56": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 203
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/openai-adsbot.json": {
+      "latest": "f55943421944b45881b4b3b05bfb0824be6c2c11668a2c31ff510efdb24d871e",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f55943421944b45881b4b3b05bfb0824be6c2c11668a2c31ff510efdb24d871e": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 169
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/openai-chatgpt-user.json": {
+      "latest": "d3398eeb2ef5cd6c48249c1dc3b94430a1e0e019c33460f6f2a10199de94e8c3",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d3398eeb2ef5cd6c48249c1dc3b94430a1e0e019c33460f6f2a10199de94e8c3": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7054
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/openai-searchbot.json": {
+      "latest": "da2cac2964b16428e9aa89697b65f176e91ad9921a1fd4147e51e7bbc99f53bd",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "da2cac2964b16428e9aa89697b65f176e91ad9921a1fd4147e51e7bbc99f53bd": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 859
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/pagerduty.json": {
+      "latest": "f98cdacfe9670dcc3e272a55d068d5a3e20fbaca655d96fb94babce96b2c46eb",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f98cdacfe9670dcc3e272a55d068d5a3e20fbaca655d96fb94babce96b2c46eb": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 674
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/perplexity-user.json": {
+      "latest": "959bc0650530c448f96bd559c87f6e07d9c0cddffcba744c10c749959e1f19c5",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "959bc0650530c448f96bd559c87f6e07d9c0cddffcba744c10c749959e1f19c5": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 350
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/perplexitybot.json": {
+      "latest": "12c6703c1f6e8bae88a9fb92bd1d1e99ff997729955c85029e230ab256d04a4f",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "12c6703c1f6e8bae88a9fb92bd1d1e99ff997729955c85029e230ab256d04a4f": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 510
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/petalbot.json": {
+      "latest": "a00e5e0b90958915ea57da88692dc9aa076516b8636658a6855d924052c57a3c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "a00e5e0b90958915ea57da88692dc9aa076516b8636658a6855d924052c57a3c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 232
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/pinterest.json": {
+      "latest": "ff5622120331ec1c04d049452bfde4f6cea0687c368cdc016f4ab5a4d4ffcc9a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ff5622120331ec1c04d049452bfde4f6cea0687c368cdc016f4ab5a4d4ffcc9a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 198
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/qwant.json": {
+      "latest": "6114493cb8613d0ec38f79aac3b90a3589aa27a91939b651678e31ab7c37253a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6114493cb8613d0ec38f79aac3b90a3589aa27a91939b651678e31ab7c37253a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 112
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/semrush.json": {
+      "latest": "e92e08998b6fa33bae4b69b5c6945b7dc7a0e204e1ca609d94e93e675472428c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "e92e08998b6fa33bae4b69b5c6945b7dc7a0e204e1ca609d94e93e675472428c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 247
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/seznam.json": {
+      "latest": "f828f49de7ea3fbc46c04a6f93c359e050496b4df1da48d561e12f0eb42796bb",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f828f49de7ea3fbc46c04a6f93c359e050496b4df1da48d561e12f0eb42796bb": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 224
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/sogou.json": {
+      "latest": "81dc660abd001baf90b5355d9f0bb52b33d4006c58c2f1f05ab125b051de60ba",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "81dc660abd001baf90b5355d9f0bb52b33d4006c58c2f1f05ab125b051de60ba": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 126
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/telegram.json": {
+      "latest": "05d7836cf66d1a66e1a1b32149826f955ec13465d630531071ad36dde2ea18b6",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "05d7836cf66d1a66e1a1b32149826f955ec13465d630531071ad36dde2ea18b6": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 385
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/twitterbot.json": {
+      "latest": "97786b5481d9c5c4eeb72787621b8e4072c610ebd0cd74cff42918bb6f04f485",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "97786b5481d9c5c4eeb72787621b8e4072c610ebd0cd74cff42918bb6f04f485": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 295
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/uptimerobot.json": {
+      "latest": "6b2c1e1a30790f1c9e75feffbebdac6937d188a180010f00a659120fffc8ae95",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "6b2c1e1a30790f1c9e75feffbebdac6937d188a180010f00a659120fffc8ae95": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 5590
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/wikimedia-citoid.json": {
+      "latest": "8d011b0ff27a8dd2535e0e0d41a8f14b8358f2e597a80818881b4aaca66b5f94",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8d011b0ff27a8dd2535e0e0d41a8f14b8358f2e597a80818881b4aaca66b5f94": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 177
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/wikimedia-zotero-translation-server.json": {
+      "latest": "b983f3549e9e9d5a96d207637de993178ea5c935cb441f2756f371e7841b1790",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "b983f3549e9e9d5a96d207637de993178ea5c935cb441f2756f371e7841b1790": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 232
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/yahoo.json": {
+      "latest": "00b4ffa5980abdf3933cff367249b44da59c7efd4b600e774870f7b386bba7e5",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "00b4ffa5980abdf3933cff367249b44da59c7efd4b600e774870f7b386bba7e5": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 133
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/yandex.json": {
+      "latest": "968fd22e23f4395d293fd0dc822d400f83fc5838d93799c949d287752b3e2c51",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "968fd22e23f4395d293fd0dc822d400f83fc5838d93799c949d287752b3e2c51": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 183
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/legit_bots/youbot.json": {
+      "latest": "dfdd183ce75f1c8fd07a49438c56dee0e1489138dab8f8645f665eb0fcd49053",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "dfdd183ce75f1c8fd07a49438c56dee0e1489138dab8f8645f665eb0fcd49053": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 137
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/rdns_corporate_proxies.regex": {
+      "latest": "8dd8644051582f5d92fa2bb1839ebbc37789f0b89888b537a6681cdc47df58d8",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "8dd8644051582f5d92fa2bb1839ebbc37789f0b89888b537a6681cdc47df58d8": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 84
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/rdns_letsencrypt.regex": {
+      "latest": "c84c85273b8a1d20d3f3412e6fd1ce6c747e2a54c3e2803ada8df6c2c6378829",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "c84c85273b8a1d20d3f3412e6fd1ce6c747e2a54c3e2803ada8df6c2c6378829": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 38
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/search_engine_crawlers/google_special_crawlers_ipv4.txt": {
+      "latest": "ec5857d4cbc4dbf2f80ef742633dc436d58a15e837049ce7783412eabfd6e17b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "ec5857d4cbc4dbf2f80ef742633dc436d58a15e837049ce7783412eabfd6e17b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2305
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/search_engine_crawlers/google_special_crawlers_ipv6.txt": {
+      "latest": "f9bf91554c88896293cd11acc4409dd16a52dbc62528b2f249e6431915263618",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f9bf91554c88896293cd11acc4409dd16a52dbc62528b2f249e6431915263618": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3400
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/search_engine_crawlers/ip_seo_bots.txt": {
+      "latest": "d0f69f71e833c1082b5d7d3a0ff3ff4b65c24b80602768a1331f19cb7669c8a5",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "d0f69f71e833c1082b5d7d3a0ff3ff4b65c24b80602768a1331f19cb7669c8a5": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 401
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/search_engine_crawlers/rdns_seo_bots.txt": {
+      "latest": "eaedc270b572ec4f99df5c78e233a6a1a645cc46689e2f01d82f8b967f1e35c9",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "eaedc270b572ec4f99df5c78e233a6a1a645cc46689e2f01d82f8b967f1e35c9": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 205
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/benign_bots/search_engine_crawlers/rnds_seo_bots.regex": {
+      "latest": "fde81a2eaf8482e6df87f3f9e49db63cd562ac7dca079bf1167b3a1c49ed0b44",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "fde81a2eaf8482e6df87f3f9e49db63cd562ac7dca079bf1167b3a1c49ed0b44": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 245
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/cdn_providers/arvancloud_ips.txt": {
+      "latest": "7357e3c11af8073d5a8c147c704e2c5a816a6c2cc4046918b00e5986e98e9967",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "7357e3c11af8073d5a8c147c704e2c5a816a6c2cc4046918b00e5986e98e9967": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 220
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/cdn_providers/aws_cloudfront_ipv4.txt": {
+      "latest": "f9d3f16efdb13e1a7182553deb25672e9a8743e8f735ce9f44988d2801e721e4",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f9d3f16efdb13e1a7182553deb25672e9a8743e8f735ce9f44988d2801e721e4": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 3393
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/cdn_providers/aws_cloudfront_ipv6.txt": {
+      "latest": "89b01ba33996e2b9397795ed00f2260e778c312629af3da5d4e4687a50318e8a",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "89b01ba33996e2b9397795ed00f2260e778c312629af3da5d4e4687a50318e8a": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 690
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/cdn_providers/bunny_ip6s.txt": {
+      "latest": "eafbf281784700a740cf3ba1dfe179f35513db87982c58bc9d0a57a8b3dd732c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "eafbf281784700a740cf3ba1dfe179f35513db87982c58bc9d0a57a8b3dd732c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 7856
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/cdn_providers/bunny_ips.txt": {
+      "latest": "813aee74fc7e1e3e5f412cd7dd0860b47209baa809c14063e0c1ec59fb12437c",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "813aee74fc7e1e3e5f412cd7dd0860b47209baa809c14063e0c1ec59fb12437c": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 8666
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/cdn_providers/cloudflare_ip6s.txt": {
+      "latest": "9e9d39e3e83bad00c4decafd53c63fa62029f3d95db68de937d2be28234ca0a9",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "9e9d39e3e83bad00c4decafd53c63fa62029f3d95db68de937d2be28234ca0a9": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 104
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/cdn_providers/cloudflare_ips.txt": {
+      "latest": "f02c6d83bc01ab0ae8577160e036d700c7455359bce054df884e5d7d9e4e9e7b",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f02c6d83bc01ab0ae8577160e036d700c7455359bce054df884e5d7d9e4e9e7b": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 230
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/cdn_providers/gcore_ipv4.txt": {
+      "latest": "f8cdbac97160c54bdd4428239bc507e5ea0474f018fabdca9d8ca1049e6c86a6",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "f8cdbac97160c54bdd4428239bc507e5ea0474f018fabdca9d8ca1049e6c86a6": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 16120
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/cdn_providers/gcore_ipv6.txt": {
+      "latest": "495d0c3afb7d3b82184b80cc3d7c9bc4e1f7c91fa2bdade7d1162281ce5e747d",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "495d0c3afb7d3b82184b80cc3d7c9bc4e1f7c91fa2bdade7d1162281ce5e747d": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 21714
+        }
+      },
+      "visibility": "public"
+    },
+    "whitelists/cdn_providers/quic_cloud_ips.txt": {
+      "latest": "50218a9e8d85be89cbb948ccc31af8290cab6e2e50b7094bcf1a0d83244e4128",
+      "publisher": "crowdsecurity",
+      "source": "sec-lists",
+      "versions": {
+        "50218a9e8d85be89cbb948ccc31af8290cab6e2e50b7094bcf1a0d83244e4128": {
+          "published_at": "2026-12-16T15:57:26Z",
+          "size": 2153
+        }
+      },
+      "visibility": "public"
+    }
+  },
+  "format": 1
+}
